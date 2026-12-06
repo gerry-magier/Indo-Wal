@@ -580,7 +580,10 @@
     const AVAILABILITY_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSnt-PosUrWCjXTaoxy0nq9-phcCmBkonDjtQ3kF9VRaexQ5QCxaDnk3H85-Sg3ZIlTm3H7NFI6s-bQ/pub?gid=0&single=true&output=csv";
 
     const blockedDays = new Set();
-    const state = { year: 2027, month: 9, start: null, end: null, persons: 1 };
+    const OPEN_SHARED_TRIPS = [
+      { start: '2026-11-22', end: '2026-11-24' }
+    ];
+    const state = { year: is2027Page ? 2027 : 2026, month: is2027Page ? 9 : 10, start: null, end: null, persons: 1 };
 
     function getMaxSelectionDays() {
       return MAX_DAYS;
