@@ -362,7 +362,7 @@
       setTabActive(mode);
       updateEndDateConstraints();
 
-      if (isShared && state.start && state.end && daysBetweenInclusive(state.start, state.end) > MAX_SHARED_DAYS) {
+      if (isShared && state.start && state.end && daysBetweenInclusive(state.start, state.end) > MAX_DAYS) {
         state.start = null;
         state.end = null;
         syncFormDates();
@@ -409,13 +409,9 @@
       if (!sharedPrice) return;
       const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
       const days = Number(sharedDays?.value) || 1;
-      const price = SHARED_PRICE_PER_PERSON?.[days];
-      if (!price) return;
       if (sharedDaysValue) sharedDaysValue.value = String(days);
 
-      sharedPrice.textContent = isGerman
-        ? `Pro Person: US$${price.usd.toLocaleString()} / €${price.eur.toLocaleString()} für ${days} Tag${days > 1 ? 'e' : ''}`
-        : `Per person: US$${price.usd.toLocaleString()} / €${price.eur.toLocaleString()} for ${days} day${days > 1 ? 's' : ''}`;
+      sharedPrice.textContent = formatSharedPrice(days, isGerman);
     }
 
     function updateSharedSelection() {
@@ -429,8 +425,8 @@
       if (!state.end) {
         if (sharedDays) sharedDays.value = '1';
         sharedSelectedDates.textContent = isGerman
-          ? `Start: ${formatNice(state.start)}. Enddatum wählen, maximal ${MAX_SHARED_DAYS} Tage.`
-          : `Start: ${formatNice(state.start)}. Choose an end date, up to ${MAX_SHARED_DAYS} days.`;
+          ? `Start: ${formatNice(state.start)}. Enddatum wählen, maximal ${MAX_DAYS} Tage.`
+          : `Start: ${formatNice(state.start)}. Choose an end date, up to ${MAX_DAYS} days.`;
       } else {
         const days = daysBetweenInclusive(state.start, state.end);
         if (sharedDays) sharedDays.value = String(days);
@@ -446,9 +442,6 @@
         const contactPath = document.documentElement.lang?.toLowerCase().startsWith('de') ? '/de/contact.html' : '/contact.html';
         window.location.href = `${contactPath}?request=1`;
         return;
-      }
-      if (mode === 'booking' && isOpenSharedTripRange(state.start, state.end || state.start)) {
-        mode = 'shared';
       }
       closeMobileMenu();
 
@@ -478,31 +471,6 @@
           openModal(btn.dataset.mode || 'contact');
         }
 
-        const openTripBtn = e.target.closest('[data-join-open-trip]');
-        if (openTripBtn) {
-          e.preventDefault();
-          const tripStart = parseDateInput(openTripBtn.dataset.start || OPEN_SHARED_TRIPS[0].start);
-          const tripEnd = parseDateInput(openTripBtn.dataset.end || OPEN_SHARED_TRIPS[0].end);
-          if (!tripStart || !tripEnd) {
-            throw new Error('Open trip button has an invalid date range.');
-          }
-          state.year = tripStart.getFullYear();
-          state.month = tripStart.getMonth();
-          state.start = tripStart;
-          state.end = tripEnd;
-          syncFormDates();
-          renderAllCalendars();
-          updateMeta('main');
-          openModal('shared');
-          updateMeta('booking');
-          if (availabilityNoteField) {
-            const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
-            const formatTripDate = (date) => date.toLocaleDateString(isGerman ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-            availabilityNoteField.value = isGerman
-              ? `Offener Shared Trip ${formatTripDate(state.start)}–${formatTripDate(state.end)}: Plätze verfügbar.`
-              : `Open shared trip ${formatTripDate(state.start)}–${formatTripDate(state.end)}: places available.`;
-          }
-        }
       });
 
       if (closeBtn) closeBtn.addEventListener('click', closeModal);
@@ -584,82 +552,27 @@
     // CALENDAR + AVAILABILITY (Oct/Nov only, jump years)
     // ============================================================
     const SEASON_MONTHS = [9, 10]; // Oct=9, Nov=10
-    const MIN_YEAR = 2026;
+    const MIN_YEAR = 2027;
     const MAX_YEAR = 2029;
     const MAX_DAYS = 5;
-    const MAX_SHARED_DAYS = 3;
-    const is2027Page = window.location.pathname.includes('timor-leste-blue-whale-2027');
+    const PRIVATE_PRICE = {
+      eur: { 1: 1150, 2: 2300, 3: 3450, 4: 4600, 5: 5750 },
+      usd: { 1: 1250, 2: 2500, 3: 3750, 4: 5000, 5: 6250 }
+    };
+    const SHARED_PRICE_PER_PERSON_PER_DAY = 300;
 
-    const PRIVATE_PRICE_2026 = {
-      1: 3000,
-      2: 3200,
-      3: 3400,
-      4: 3600,
-      5: 3800
-    };
-    const PRIVATE_USD_2026 = {
-      1: 3500,
-      2: 3750,
-      3: 4000,
-      4: 4250,
-      5: 4500
-    };
-    const PRIVATE_PRICE_2027 = {
-      1: 2750,
-      2: 3400,
-      3: 4050,
-      4: 4750,
-      5: 5500
-    };
-    const PRIVATE_USD_2027 = {
-      1: 3250,
-      2: 4000,
-      3: 4750,
-      4: 5550,
-      5: 6450
-    };
-    const SHARED_PRICE_PER_PERSON = {
-      1: { usd: 400, eur: 350 },
-      2: { usd: 700, eur: 600 },
-      3: { usd: 950, eur: 800 }
-    };
-
-    function isOpenSharedTripRange(start, end) {
-      if (!start || !end) return false;
-      const date = new Date(start.getFullYear(), start.getMonth(), start.getDate());
-      const lastDate = new Date(end.getFullYear(), end.getMonth(), end.getDate());
-      for (; date <= lastDate; date.setDate(date.getDate() + 1)) {
-        if (!isOpenSharedTripDate(date)) return false;
-      }
-      return daysBetweenInclusive(start, end) <= MAX_SHARED_DAYS;
-    }
-
-    function formatSharedPrice(price, days, isGerman) {
+    function formatSharedPrice(days, isGerman) {
       const locale = isGerman ? 'de-DE' : 'en-US';
-      const formattedUsd = price.usd.toLocaleString(locale);
-      const formattedEur = price.eur.toLocaleString(locale);
+      const total = (SHARED_PRICE_PER_PERSON_PER_DAY * days).toLocaleString(locale);
       return isGerman
-        ? `Offener Trip: US$${formattedUsd} / €${formattedEur} pro Person für ${days} ${days === 1 ? 'Tag' : 'Tage'}`
-        : `Open trip: US$${formattedUsd} / €${formattedEur} per person for ${days} day${days === 1 ? '' : 's'}`;
+        ? `US$300 pro Person und Tag${days > 1 ? ` · US$${total} pro Person für ${days} Tage` : ''}`
+        : `US$300 per person per day${days > 1 ? ` · US$${total} per person for ${days} days` : ''}`;
     }
 
     function fromPriceText(isGerman) {
-      const set = getPrivatePriceSet();
       return isGerman
-        ? `Privat ab US$${set.usd[1].toLocaleString('de-DE')} / €${set.eur[1].toLocaleString('de-DE')} pro Gruppe (1 Tag, bis 5 Gäste)`
-        : `Private from US$${set.usd[1].toLocaleString('en-US')} / €${set.eur[1].toLocaleString('en-US')} per group (1 day, up to 5 guests)`;
-    }
-
-    function getPrivatePriceSet() {
-      return state.year >= 2027 ? {
-        eur: PRIVATE_PRICE_2027,
-        usd: PRIVATE_USD_2027,
-        label: '2027+ fixed private prices'
-      } : {
-        eur: PRIVATE_PRICE_2026,
-        usd: PRIVATE_USD_2026,
-        label: '2026 private pricing'
-      };
+        ? 'Privat: US$1.250 / €1.150 pro Tag für die Gruppe (bis 5 Gäste, max. 5 Tage)'
+        : 'Private: US$1,250 / €1,150 per day for the group (up to 5 guests, max. 5 days)';
     }
 
     // ---- Google Sheet availability (CSV)
@@ -667,14 +580,10 @@
     const AVAILABILITY_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSnt-PosUrWCjXTaoxy0nq9-phcCmBkonDjtQ3kF9VRaexQ5QCxaDnk3H85-Sg3ZIlTm3H7NFI6s-bQ/pub?gid=0&single=true&output=csv";
 
     const blockedDays = new Set();
-    const OPEN_SHARED_TRIPS = [
-      { start: '2026-10-28', end: '2026-10-30' },
-      { start: '2026-11-22', end: '2026-11-24' }
-    ];
-    const state = { year: is2027Page ? 2027 : 2026, month: 9, start: null, end: null, persons: 1 };
+    const state = { year: 2027, month: 9, start: null, end: null, persons: 1 };
 
-    function getMaxSelectionDays(prefix) {
-      return prefix === 'booking' && requestType?.value === 'shared' ? MAX_SHARED_DAYS : MAX_DAYS;
+    function getMaxSelectionDays() {
+      return MAX_DAYS;
     }
 
     function dateToISO(d) {
@@ -742,11 +651,6 @@
       return blockedDays.has(dateToISO(d));
     }
 
-    function isOpenSharedTripDate(d) {
-      const date = dateToISO(d);
-      return OPEN_SHARED_TRIPS.some((trip) => date >= trip.start && date <= trip.end);
-    }
-
     function selectionContainsBlockedDays(start, end) {
       if (!start || !end) return false;
       const a = new Date(start.getFullYear(), start.getMonth(), start.getDate());
@@ -791,16 +695,7 @@
           continue;
         }
 
-        if (isOpenSharedTripDate(d)) {
-          const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
-          const dateLabel = d.toLocaleDateString(isGerman ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-          const openTripLabel = isGerman
-            ? 'Offener Shared Trip, Plätze verfügbar · US$400 / €350 pro Person und Tag'
-            : 'Open shared trip, places available · US$400 / €350 per person per day';
-          cell.classList.add('open-shared-trip');
-          cell.title = `${dateLabel}: ${openTripLabel}`;
-          cell.setAttribute('aria-label', `${dateLabel}: ${openTripLabel}`);
-        } else if (isBlockedDate(d)) {
+        if (isBlockedDate(d)) {
           cell.classList.add('blocked');
           cell.title = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de')
             ? 'Als ausgebucht markiert, Anfrage trotzdem möglich'
@@ -827,7 +722,7 @@
             else { state.end = d; }
 
             const n = daysBetweenInclusive(state.start, state.end);
-            const maxDays = getMaxSelectionDays(prefix);
+            const maxDays = getMaxSelectionDays();
             if (n > maxDays) {
               const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
               showToast(isGerman ? `Maximal ${maxDays} Tage. Bitte wähle einen kürzeren Zeitraum.` : `Maximum ${maxDays} days. Please choose a shorter range.`);
@@ -838,9 +733,6 @@
             }
           }
 
-          if (prefix === 'booking' && requestType?.value === 'booking' && isOpenSharedTripRange(state.start, state.end || state.start)) {
-            setMode('shared');
-          }
           syncFormDates();
           if (requestType?.value === 'shared') updateSharedSelection();
           updateMeta('main');
@@ -877,7 +769,7 @@
         ? (isGerman ? `Termine: ${formatNice(state.start)} → ${formatNice(state.end)} (${meta.nDays} Tag${meta.nDays > 1 ? 'e' : ''})` : `Dates: ${formatNice(state.start)} → ${formatNice(state.end)} (${meta.nDays} day${meta.nDays > 1 ? 's' : ''})`)
         : (isGerman ? `Termin: ${formatNice(state.start)}` : `Date: ${formatNice(state.start)}`);
       if (sPrice) sPrice.textContent = meta.shared
-        ? (isGerman ? `Shared Trip: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} pro Person` : `Shared trip: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} per person`)
+        ? (isGerman ? `Shared Trip: US$${meta.usd.toLocaleString()} pro Person` : `Shared trip: US$${meta.usd.toLocaleString()} per person`)
         : (isGerman ? `Gesamtpreis: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} fest` : `Total price: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} fixed`);
     }
 
@@ -887,7 +779,7 @@
       const total = $(`#${prefix}TotalPrice`);
       if (!selected || !price || !total) return;
       const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
-      const maxDays = getMaxSelectionDays(prefix);
+      const maxDays = getMaxSelectionDays();
       const isSharedRequest = prefix === 'booking' && requestType?.value === 'shared';
 
       if (isSharedRequest) {
@@ -904,31 +796,18 @@
       }
 
       if (!state.start) {
-        selected.textContent = isGerman ? 'Wähle ein Startdatum (nur Okt./Nov.).' : 'Select a start date (Oct/Nov only).';
-        price.textContent = fromPriceText(isGerman);
+        selected.textContent = isGerman ? 'Wähle ein Wunschdatum (Saison: Okt./Nov.).' : 'Choose preferred dates (season: Oct/Nov).';
+        price.textContent = isSharedRequest ? formatSharedPrice(1, isGerman) : fromPriceText(isGerman);
         total.textContent = '';
         updateSummary(null);
         return;
       }
 
       if (state.start && !state.end) {
-        if (isOpenSharedTripRange(state.start, state.start)) {
-          const sharedPrice = SHARED_PRICE_PER_PERSON[1];
-          const totalUsd = sharedPrice.usd * state.persons;
-          const totalEur = sharedPrice.eur * state.persons;
-          selected.textContent = isGerman
-            ? `Offener Trip: ${formatNice(state.start)} · Plätze verfügbar`
-            : `Open trip: ${formatNice(state.start)} · places available`;
-          price.textContent = `${formatSharedPrice(sharedPrice, 1, isGerman)}${state.persons > 1
-            ? (isGerman ? ` · Gesamt für ${state.persons}: US$${totalUsd.toLocaleString('de-DE')} / €${totalEur.toLocaleString('de-DE')}` : ` · total for ${state.persons}: US$${totalUsd.toLocaleString('en-US')} / €${totalEur.toLocaleString('en-US')}`)
-            : ''}`;
-          total.textContent = isGerman ? 'Shared-Trip-Preis statt Privat-Expeditionspreis.' : 'Shared trip price, not the private expedition price.';
-          updateSummary({ nDays: 1, all: sharedPrice.eur, usd: sharedPrice.usd, shared: true });
-          return;
-        }
         if (isSharedRequest) {
-          price.textContent = '';
+          price.textContent = formatSharedPrice(1, isGerman);
           total.textContent = '';
+          updateSummary(null);
           return;
         }
         selected.textContent = isGerman ? `Ausgewählt: ${formatNice(state.start)} (Enddatum wählen, max. ${maxDays} Tage)` : `Selected: ${formatNice(state.start)} (choose end date, max ${maxDays} days)`;
@@ -939,36 +818,25 @@
       }
 
       const nDays = daysBetweenInclusive(state.start, state.end);
-      if (isOpenSharedTripRange(state.start, state.end)) {
-        const sharedPrice = SHARED_PRICE_PER_PERSON[nDays];
-        const totalUsd = sharedPrice.usd * state.persons;
-        const totalEur = sharedPrice.eur * state.persons;
-        selected.textContent = isGerman
-          ? `Offener Trip: ${formatNice(state.start)} → ${formatNice(state.end)} (${nDays} Tage) · Plätze verfügbar`
-          : `Open trip: ${formatNice(state.start)} → ${formatNice(state.end)} (${nDays} days) · places available`;
-        price.textContent = `${formatSharedPrice(sharedPrice, nDays, isGerman)}${state.persons > 1
-          ? (isGerman ? ` · Gesamt für ${state.persons}: US$${totalUsd.toLocaleString('de-DE')} / €${totalEur.toLocaleString('de-DE')}` : ` · total for ${state.persons}: US$${totalUsd.toLocaleString('en-US')} / €${totalEur.toLocaleString('en-US')}`)
-          : ''}`;
-        total.textContent = isGerman ? 'Shared-Trip-Preis statt Privat-Expeditionspreis.' : 'Shared trip price, not the private expedition price.';
-        updateSummary({ nDays, all: sharedPrice.eur, usd: sharedPrice.usd, shared: true });
-        return;
-      }
       if (isSharedRequest) {
-        price.textContent = '';
-        total.textContent = '';
+        const sharedTotal = SHARED_PRICE_PER_PERSON_PER_DAY * nDays;
+        price.textContent = formatSharedPrice(nDays, isGerman);
+        total.textContent = isGerman
+          ? 'Der Termin ist ein Wunschzeitraum; die konkreten Shared-Trip-Tage werden noch bekannt gegeben.'
+          : 'These are preferred dates; the specific Shared Trip dates will be announced later.';
+        updateSummary({ nDays, usd: sharedTotal, shared: true });
         return;
       }
-      const priceSet = getPrivatePriceSet();
-      const totalPrice = priceSet.eur[nDays] || 0;
-      const totalUsdPrice = priceSet.usd[nDays] || 0;
+      const totalPrice = PRIVATE_PRICE.eur[nDays] || 0;
+      const totalUsdPrice = PRIVATE_PRICE.usd[nDays] || 0;
       const perPerson = state.persons > 0 ? Math.round(totalPrice / state.persons) : 0;
       const perPersonUsd = state.persons > 0 ? Math.round(totalUsdPrice / state.persons) : 0;
 
       selected.textContent = isGerman ? `Ausgewählt: ${formatNice(state.start)} → ${formatNice(state.end)} (${nDays} Tag${nDays > 1 ? 'e' : ''})` : `Selected: ${formatNice(state.start)} → ${formatNice(state.end)} (${nDays} day${nDays > 1 ? 's' : ''})`;
       price.textContent = isGerman ? `Gesamtpreis: US$${totalUsdPrice.toLocaleString()} / €${totalPrice.toLocaleString()} (Richtwert pro Person: US$${perPersonUsd.toLocaleString()} / €${perPerson.toLocaleString()})` : `Total price: US$${totalUsdPrice.toLocaleString()} / €${totalPrice.toLocaleString()} (per-person reference: US$${perPersonUsd.toLocaleString()} / €${perPerson.toLocaleString()})`;
       total.textContent = isGerman
-        ? (state.year >= 2027 ? 'Hinweis: Fester Gesamtpreis in beiden Währungen ab 2027; der Richtwert pro Person dient nur zur Orientierung.' : 'Hinweis: 2026 private pricing. Zusätzlich verfügbar: Shared Trip ab US$400 / €350 pro Person.')
-        : (state.year >= 2027 ? 'Note: Fixed total price in both currencies from 2027 onward; the per-person reference is for orientation only.' : 'Note: 2026 private pricing. Also available: Shared Trip from US$400 / €350 per person.');
+        ? 'Fester Tagespreis für die private Gruppe, unabhängig von der Gruppengröße; maximal 5 Tage.'
+        : 'Fixed daily rate for the private group, regardless of group size; maximum 5 days.';
 
       updateSummary({ nDays, all: totalPrice, usd: totalUsdPrice });
     }

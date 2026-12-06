@@ -1147,9 +1147,6 @@ a:hover{color:#2d7ea5}
   box-shadow:var(--shadow);
   padding:1.25rem 1.25rem 1.1rem;
 }
-.open-trip-list{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-bottom:1rem;
-}
 .open-trip-callout{
   display:flex;align-items:center;justify-content:space-between;gap:1rem;
   min-width:0;margin:0;padding:.75rem .85rem;border:1px solid rgba(28,112,84,.24);
@@ -1162,23 +1159,10 @@ a:hover{color:#2d7ea5}
 .open-trip-seats{margin-top:.1rem!important;font-size:.88rem;font-weight:750;color:#176b4c}
 .open-trip-price{margin-top:.1rem!important;font-size:.92rem;font-weight:900;color:var(--text)}
 .open-trip-callout .btn{flex:none;padding:.7rem .85rem}
-.open-trip-legend{
-  display:flex;align-items:center;gap:.45rem;margin:0 0 .4rem;
-  font-size:.82rem;font-weight:750;color:var(--muted);
-}
-.open-trip-legend span{
-  width:12px;height:12px;border:1px solid rgba(28,112,84,.5);
-  border-radius:4px;background:rgba(57,154,111,.22);
-}
 .open-trip-modal-note{
   padding:.8rem .9rem;border-radius:14px;background:rgba(224,245,235,.72);
   color:#176b4c;font-size:1rem;line-height:1.55;
 }
-.cell.open-shared-trip{
-  background:rgba(57,154,111,.16);border-color:rgba(28,112,84,.5);color:#145d42;
-  box-shadow:inset 0 -3px 0 rgba(28,112,84,.3);
-}
-.cell.open-shared-trip:hover{background:rgba(57,154,111,.25)}
 .cal-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.8rem}
 .cal-title{font-weight:950;color:var(--brand);letter-spacing:-0.01em}
 .cal-nav{
@@ -1200,9 +1184,6 @@ a:hover{color:#2d7ea5}
 .cell:hover{background:rgba(45,126,165,.08)}
 .cell.blank{border-color:transparent;background:transparent;cursor:default}
 .cell.selected{background:rgba(20,60,90,.14);border-color:rgba(20,60,90,.18);color:var(--brand)}
-.cell.selected.open-shared-trip{
-  background:rgba(57,154,111,.2);border-color:rgba(28,112,84,.58);color:#145d42;
-}
 .cell.blocked{
   opacity:.45;
   cursor:pointer;
@@ -1226,7 +1207,6 @@ a:hover{color:#2d7ea5}
 .cal-cta.two-cta{grid-template-columns:1fr 1fr}
 @media (max-width:680px){.cal-cta.two-cta{grid-template-columns:1fr}}
 @media (max-width:560px){
-  .open-trip-list{grid-template-columns:1fr}
   .open-trip-callout{align-items:stretch;flex-direction:column}
   .open-trip-callout .btn{width:100%}
 }
