@@ -583,7 +583,8 @@
     const OPEN_SHARED_TRIPS = [
       { start: '2026-11-22', end: '2026-11-24' }
     ];
-    const state = { year: is2027Page ? 2027 : 2026, month: is2027Page ? 9 : 10, start: null, end: null, persons: 1 };
+    const is2027Page = window.location.pathname.includes('2027');
+    const state = { year: is2027Page ? 2027 : MIN_YEAR, month: is2027Page ? 9 : 10, start: null, end: null, persons: 1 };
 
     function getMaxSelectionDays() {
       return MAX_DAYS;
