@@ -1,0 +1,6 @@
+# Original camera files (too large for the website, web versions live in assets/optimized/)
+assets/Fotos season 2026/
+
+# Local Python environment for image processing (not part of the website)
+.venv/
+__pycache__/

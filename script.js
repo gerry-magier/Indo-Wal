@@ -580,11 +580,7 @@
     const AVAILABILITY_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSnt-PosUrWCjXTaoxy0nq9-phcCmBkonDjtQ3kF9VRaexQ5QCxaDnk3H85-Sg3ZIlTm3H7NFI6s-bQ/pub?gid=0&single=true&output=csv";
 
     const blockedDays = new Set();
-    const OPEN_SHARED_TRIPS = [
-      { start: '2026-11-22', end: '2026-11-24' }
-    ];
-    const is2027Page = window.location.pathname.includes('2027');
-    const state = { year: is2027Page ? 2027 : MIN_YEAR, month: is2027Page ? 9 : 10, start: null, end: null, persons: 1 };
+    const state = { year: MIN_YEAR, month: SEASON_MONTHS[0], start: null, end: null, persons: 1 };
 
     function getMaxSelectionDays() {
       return MAX_DAYS;
@@ -633,7 +629,8 @@
 
     function monthName(y, m) {
       const d = new Date(y, m, 1);
-      return d.toLocaleDateString(undefined, { year: 'numeric', month: 'long' });
+      const pageLang = (document.documentElement.lang || 'en').toLowerCase().startsWith('de') ? 'de-DE' : 'en-GB';
+      return d.toLocaleDateString(pageLang, { year: 'numeric', month: 'long' });
     }
 
     function nextSeasonMonth(y, m) {
