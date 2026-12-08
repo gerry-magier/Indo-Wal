@@ -637,6 +637,8 @@ body.tx :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border
 .tx .blog-featured-image,.tx .blog-content img{border-radius:var(--r);box-shadow:none}
 .tx .blog-featured-image{width:100%;max-height:70vh;object-fit:cover}
 .tx .blog-content img{max-height:80vh;width:auto;max-width:100%;margin-inline:auto;display:block}
+.tx .blog-pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:2rem 0}
+.tx .blog-content .blog-pair img{margin:0;width:100%;height:100%;max-height:none;aspect-ratio:1;object-fit:cover}
 .tx .blog-content{color:var(--ink-2)}
 .tx .blog-content h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.1rem);letter-spacing:-.01em;color:var(--ink);max-width:none}
 .tx .blog-content h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--ink)}
