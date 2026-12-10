@@ -28,6 +28,7 @@
 
   <link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/" />
 
+  <!-- TODO OWNER P2.1: add Instagram/TripAdvisor profile URLs to Organization.sameAs once they exist; add a PostalAddress once the Impressum address is settled -->
   <script type="application/ld+json">
 
   {
@@ -36,7 +37,7 @@
 
     "@graph": [
 
-      { "@type": "Organization", "@id": "https://twinexpeditions.com/#organization", "name": "Twin Expeditions", "sameAs": ["https://www.google.com/maps?cid=4922873302296551527"], "legalName": "Twin Adventures GbR", "url": "https://twinexpeditions.com/", "logo": "https://twinexpeditions.com/assets/favicon.png", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "availableLanguage": ["en", "de"] } },
+      {"@type": "Organization", "@id": "https://twinexpeditions.com/#organization", "name": "Twin Expeditions", "legalName": "Twin Adventures GbR", "url": "https://twinexpeditions.com/", "logo": {"@type": "ImageObject", "url": "https://twinexpeditions.com/assets/favicon.png", "width": 500, "height": 500}, "description": "Private expeditions in Timor-Leste and Indonesia: blue whale tours from Dili, Papua expeditions and an overland journey across Flores. Run by twin brothers Gerret and Bennet Marx.", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "founder": [{"@type": "Person", "@id": "https://twinexpeditions.com/about.html#gerret", "name": "Gerret Marx"}, {"@type": "Person", "@id": "https://twinexpeditions.com/about.html#bennet", "name": "Bennet Marx"}], "knowsLanguage": ["en", "de", "id"], "areaServed": [{"@type": "Country", "name": "Timor-Leste"}, {"@type": "Country", "name": "Indonesia"}], "sameAs": ["https://www.google.com/maps?cid=4922873302296551527", "https://www.youtube.com/@TwinExpeditions"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "availableLanguage": ["en", "de"]}},
 
       { "@type": "WebSite", "@id": "https://twinexpeditions.com/#website", "name": "Twin Expeditions", "alternateName": ["Twin Expeditions", "Private Expeditionen in Timor Leste und Indonesien", "Individuelle Privatreisen nach Timor Leste, Papua und Flores"], "url": "https://twinexpeditions.com/", "publisher": { "@id": "https://twinexpeditions.com/#organization" }, "inLanguage": "de" },
 
@@ -58,25 +59,26 @@
 
 
 
-  <title>Private Expeditionen in Timor Leste & Indonesien</title>
+  <title>Blauwale in Timor-Leste &amp; Expeditionen in Indonesien</title>
 
   <meta name="application-name" content="Twin Expeditions" />
 
   <meta name="apple-mobile-web-app-title" content="Twin Expeditions" />
 
-  <meta name="description" content="Private Expeditionen und Erlebnisreisen in Timor Leste und Indonesien: Blauwale in Timor Leste, Korowai und Asmat in Papua sowie Flores Rundreisen ab Labuan Bajo." />
+  <meta name="description" content="Mit Blauwalen schwimmen in Timor-Leste, abgelegenes Papua oder Flores mit dem Bemo: private Expeditionen für Abenteurer, geführt von Zwillingsbrüdern." />
 
 
 
   <meta property="og:type" content="website" />
 
-  <meta property="og:title" content="Private Expeditionen in Timor Leste & Indonesien" />
+  <meta property="og:title" content="Blauwale in Timor-Leste &amp; Expeditionen in Indonesien" />
 
   <meta property="og:site_name" content="Twin Expeditions" />
 
   <meta property="og:description" content="Private Expeditionen und Erlebnisreisen in Timor Leste und Indonesien: Blauwale in Timor Leste, Papua Expeditionen und Flores Privatreisen." />
 
 <meta property="og:image" content="https://twinexpeditions.com/assets/optimized/berg2.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 
 
 
@@ -130,7 +132,7 @@
   <!-- HERO -->
   <section class="hero home-hero" aria-labelledby="hero-title">
     <div class="hero-media">
-      <img src="/assets/optimized/berg2-1800.jpg" width="1800" height="1350" alt="Die Zwillinge Gerret und Bennet bei Sonnenaufgang" fetchpriority="high" />
+      <picture><source type="image/webp" srcset="/assets/optimized/berg2-1800.webp" /><img src="/assets/optimized/berg2-1800.jpg" width="1800" height="1350" alt="Die Zwillinge Gerret und Bennet bei Sonnenaufgang" fetchpriority="high" /></picture>
     </div>
     <div class="w hero-body">
       <p class="eyebrow">Off Paths · Für echte Abenteurer</p>
@@ -162,7 +164,7 @@
 
         <article class="exp-feature">
           <a class="ph exp-media" href="/de/timor-leste-blue-whale.html" tabindex="-1" aria-hidden="true">
-            <img src="/assets/optimized/schwimmen-2200.jpg" srcset="/assets/optimized/schwimmen.jpg 1254w, /assets/optimized/schwimmen-2200.jpg 2200w" sizes="(max-width:860px) 100vw, 55vw" width="2200" height="1467" alt="Pygmäen-Blauwal unter Wasser vor Timor-Leste" loading="lazy" />
+            <picture><source type="image/webp" srcset="/assets/optimized/schwimmen.webp 1254w, /assets/optimized/schwimmen-2200.webp 2200w" sizes="(max-width:860px) 100vw, 55vw" /><img src="/assets/optimized/schwimmen-2200.jpg" srcset="/assets/optimized/schwimmen.jpg 1254w, /assets/optimized/schwimmen-2200.jpg 2200w" sizes="(max-width:860px) 100vw, 55vw" width="2200" height="1467" alt="Pygmäen-Blauwal unter Wasser vor Timor-Leste" loading="lazy" /></picture>
           </a>
           <div class="exp-body">
             <p class="exp-meta">Timor-Leste · Ozean · Oktober–November</p>
@@ -185,7 +187,7 @@
         <div class="exp-grid">
           <article class="exp-card">
             <a class="ph exp-media" href="/de/papua.html" tabindex="-1" aria-hidden="true">
-              <img src="/assets/optimized/hero2.jpg" sizes="(max-width:860px) 100vw, 50vw" width="1800" height="1012" alt="Pfahlhäuser an einem Fluss in Papua" loading="lazy" />
+              <picture><source type="image/webp" srcset="/assets/optimized/hero2.webp" sizes="(max-width:860px) 100vw, 50vw" /><img src="/assets/optimized/hero2.jpg" sizes="(max-width:860px) 100vw, 50vw" width="1800" height="1012" alt="Pfahlhäuser an einem Fluss in Papua" loading="lazy" /></picture>
             </a>
             <p class="exp-meta">Papua · Remote · Mai–Oktober</p>
             <h3><a href="/de/papua.html">Papua: Asmat, Korowai &amp; Nabire</a></h3>
@@ -201,7 +203,7 @@
 
           <article class="exp-card">
             <a class="ph exp-media" href="/de/flores.html" tabindex="-1" aria-hidden="true">
-              <img src="/assets/optimized/jagd.jpg" sizes="(max-width:860px) 100vw, 50vw" width="975" height="1300" alt="Bootscrew aus Lamalera auf dem Meer, Flores" loading="lazy" />
+              <picture><source type="image/webp" srcset="/assets/optimized/jagd.webp" sizes="(max-width:860px) 100vw, 50vw" /><img src="/assets/optimized/jagd.jpg" sizes="(max-width:860px) 100vw, 50vw" width="975" height="1300" alt="Bootscrew aus Lamalera auf dem Meer, Flores" loading="lazy" /></picture>
             </a>
             <p class="exp-meta">Flores · Overland · Mit dem Bemo</p>
             <h3><a href="/de/flores.html">Flores Rundreise</a></h3>
@@ -228,7 +230,7 @@
           <p>Wir sprechen fließend Indonesisch und arbeiten mit lokalen Crews, Fahrern, Booten und Kontakten. Dort zählen Timing, Absprachen und Vertrauen mehr als ein fertiger Standardplan.</p>
           <p>Bevor wir eine Reise bestätigen, sagen wir dir ehrlich, ob sie zu dir passt. Wenn eine Route zu hart ist, die Saison nicht passt oder die Erwartungen unrealistisch sind, sprechen wir das an. Wir inszenieren nichts für Besucher. <a class="text-link" href="/de/ueber-uns.html">Mehr über uns</a>.</p>
         </div>
-        <figure class="ph about-photo"><img src="/assets/optimized/lamalera2.jpg" sizes="(max-width:860px) 100vw, 40vw" width="975" height="1300" alt="In Lamalera, Flores" loading="lazy" data-lightbox /></figure>
+        <figure class="ph about-photo"><picture><source type="image/webp" srcset="/assets/optimized/lamalera2.webp" sizes="(max-width:860px) 100vw, 40vw" /><img src="/assets/optimized/lamalera2.jpg" sizes="(max-width:860px) 100vw, 40vw" width="975" height="1300" alt="In Lamalera, Flores" loading="lazy" data-lightbox /></picture></figure>
       </div>
     </section>
 
@@ -240,18 +242,18 @@
           <h2 id="gal-title">Von unseren Reisen</h2>
         </div>
         <div class="gallery">
-          <figure class="ph g-big"><img src="/assets/optimized/walhai.jpg" sizes="(max-width:640px) 100vw, 50vw" width="1300" height="1138" alt="Walhai bei Nabire" loading="lazy" data-lightbox /><figcaption>Walhai bei Nabire</figcaption></figure>
-          <figure class="ph"><img src="/assets/optimized/asmat.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Asmat, Papua" loading="lazy" data-lightbox /><figcaption>Asmat, Papua</figcaption></figure>
-          <figure class="ph"><img src="/assets/optimized/kinder.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Dorf in Papua" loading="lazy" data-lightbox /><figcaption>Dorf in Papua</figcaption></figure>
-          <figure class="ph"><img src="/assets/optimized/lamalera.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Lamalera, Flores" loading="lazy" data-lightbox /><figcaption>Lamalera, Flores</figcaption></figure>
-          <figure class="ph"><img src="/assets/optimized/bagan2.jpg" sizes="(max-width:640px) 50vw, 25vw" width="731" height="1300" alt="Auf einer Bagan bei Nabire" loading="lazy" data-lightbox /><figcaption>Auf einer Bagan bei Nabire</figcaption></figure>
+          <figure class="ph g-big"><picture><source type="image/webp" srcset="/assets/optimized/walhai.webp" sizes="(max-width:640px) 100vw, 50vw" /><img src="/assets/optimized/walhai.jpg" sizes="(max-width:640px) 100vw, 50vw" width="1300" height="1138" alt="Walhai bei Nabire" loading="lazy" data-lightbox /></picture><figcaption>Walhai bei Nabire</figcaption></figure>
+          <figure class="ph"><picture><source type="image/webp" srcset="/assets/optimized/asmat.webp" sizes="(max-width:640px) 50vw, 25vw" /><img src="/assets/optimized/asmat.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Asmat, Papua" loading="lazy" data-lightbox /></picture><figcaption>Asmat, Papua</figcaption></figure>
+          <figure class="ph"><picture><source type="image/webp" srcset="/assets/optimized/kinder.webp" sizes="(max-width:640px) 50vw, 25vw" /><img src="/assets/optimized/kinder.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Dorf in Papua" loading="lazy" data-lightbox /></picture><figcaption>Dorf in Papua</figcaption></figure>
+          <figure class="ph"><picture><source type="image/webp" srcset="/assets/optimized/lamalera.webp" sizes="(max-width:640px) 50vw, 25vw" /><img src="/assets/optimized/lamalera.jpg" sizes="(max-width:640px) 50vw, 25vw" width="975" height="1300" alt="Lamalera, Flores" loading="lazy" data-lightbox /></picture><figcaption>Lamalera, Flores</figcaption></figure>
+          <figure class="ph"><picture><source type="image/webp" srcset="/assets/optimized/bagan2.webp" sizes="(max-width:640px) 50vw, 25vw" /><img src="/assets/optimized/bagan2.jpg" sizes="(max-width:640px) 50vw, 25vw" width="731" height="1300" alt="Auf einer Bagan bei Nabire" loading="lazy" data-lightbox /></picture><figcaption>Auf einer Bagan bei Nabire</figcaption></figure>
         </div>
       </div>
     </section>
 
     <!-- CLOSER -->
     <section class="closer" aria-labelledby="close-title">
-      <img src="/assets/optimized/drohne.jpg" width="1300" height="866" alt="" loading="lazy" />
+      <picture><source type="image/webp" srcset="/assets/optimized/drohne.webp" /><img src="/assets/optimized/drohne.jpg" width="1300" height="866" alt="" loading="lazy" /></picture>
       <div class="w">
         <p class="eyebrow" style="color:#f3b08f">Reise planen</p>
         <h2 id="close-title">Welche Reise passt zu dir?</h2>
