@@ -21,9 +21,9 @@ Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseit
 
 ### A2. Impressum, AGB, Datenschutz (keine Rechtsberatung; bitte prüfen lassen)
 - ~~Adresse uneinheitlich~~ **Erledigt:** überall „Immenstraße 13, 14542 Werder (Havel)“ (Impressum, Datenschutz, Footer-Popups, EN/DE).
-- **AGB:** Preise in Euro, auf der Seite aber primär US-Dollar; Rechtswahl Timor-Leste; „Zahlung sofort fällig“. Laut euch gibt es **Anzahlung oder sofortige Zahlung**, also sollten die AGB beide Wege nennen (siehe B3). Die verbindlichen AGB stehen jetzt als eigene Seite unter `/terms.html` und `/de/reisebedingungen.html` (gebaut aus `agb*.html`). Die alte Kopie im Footer-Popup ist veraltet.
+- **AGB:** Preise in Euro, auf der Seite aber primär US-Dollar; Rechtswahl Timor-Leste. **Erledigt:** Die Blauwal-AGB nennen jetzt 30 % Anzahlung (sichert die Termine) oder sofortige Vollzahlung (Papua/Flores hatten das schon). Offen siehe B3. Die verbindlichen AGB stehen jetzt als eigene Seite unter `/terms.html` und `/de/reisebedingungen.html` (gebaut aus `agb*.html`). Die alte Kopie im Footer-Popup ist veraltet.
 - **EU-OS-Plattform-Link** (Online-Streitbeilegung) im Footer-Impressum: Die Plattform wurde 2025 eingestellt, also Link entfernen oder ersetzen.
-- **Datenschutzerklärung** nennt Strato und Cloudflare als Hoster. Ihr nutzt kein Cloudflare (bestätigt), also Cloudflare-Abschnitt streichen. Tatsächlich: **GitHub Pages** (Hosting), Strato (nur DNS/Domain), **Web3Forms** (Formular), **Google Analytics 4** (nur mit Einwilligung, jetzt wirklich erst nach Opt-in geladen), YouTube-Einbettungen (laden erst nach Klick). Die Schriften sind selbst gehostet, also kein Google Fonts. Bitte anpassen.
+- **Datenschutzerklärung, erledigt:** Abschnitt 2 heißt jetzt „Hosting“; Cloudflare ist raus, GitHub Pages drin, Strato steht nur noch für Domain/DNS (Seiten EN/DE und Footer-Popups). Bitte den Abschnitt einmal rechtlich gegenlesen lassen. **Noch nicht erwähnt** sind **Web3Forms** (Anfrageformular, die wichtigste Datenerhebung) und **PayPal** (Zahlungsart). Beides sollte rein.
 - USt-IdNr. im Impressum, falls vorhanden bzw. nötig.
 
 ### A3. Saisonbericht 2026
@@ -49,7 +49,8 @@ Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseit
 Boot (Typ, Länge, Motor), Sicherheitsausrüstung (Westen, Erste Hilfe, Funk, Sauerstoff?), Schatten/Dach, Toilette. Kommt auf Hub, Buchungsseite und in die Packliste.
 
 ### B3. Buchung und Zahlung (P3.7)
-- Anzahlung **oder** sofortige Zahlung ist möglich (bestätigt). Offen: Höhe der Anzahlung und wann der Rest fällig ist; danach AGB und Buchungsseite anpassen.
+- **Erledigt:** 30 % Anzahlung sichert die Termine, alternativ sofortige Vollzahlung (Blauwal-AGB EN/DE, Footer-Popup, neue FAQ „Wie bezahle ich?“ auf der Buchungsseite EN/DE).
+- Offen: ein festes Datum für die Restzahlung (z. B. wie bei Papua/Flores „60 Tage vor Beginn“). Derzeit steht „spätestens vor Tourbeginn“. Beachten: Die Stornogebühr bis 60 Tage vorher beträgt 50 %, also mehr als die Anzahlung.
 - Zahlungswege (Überweisung, Wise, PayPal, bar?).
 - Wetterregel: Was passiert bei Absage wegen Wetter: Ersatztag, Gutschrift, Erstattung?
 - Regel für Tage ohne Wale (es gibt keine Garantie; das sollte klar dastehen).

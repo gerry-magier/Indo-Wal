@@ -123,6 +123,8 @@ Geprüft mit `python tools/check_site.py` (64 öffentliche Seiten): **0 Fehler**
 - Genauer Zeitraum der Saison 2026 auf allen Seiten entfernt (Fließtext, FAQ, Meta-Descriptions, Diagrammunterschriften, Zitierhinweis, Dataset `temporalCoverage` jetzt „2026“). Die Stat-Kachel im Saisonbericht zeigt stattdessen „18 % der Tage mit Pottwalen“. Die Prozente bleiben; eine Tagesanzahl steht weder auf der Seite noch im Quelltext.
 - Adresse überall „Immenstraße 13, 14542 Werder (Havel)“.
 - Kein Cloudflare: Die Weiterleitungs-Stubs bleiben dauerhaft.
+- Blauwal-AGB (EN/DE, Footer-Popup, `/terms.html`, `/de/reisebedingungen.html`): 30 % Anzahlung reserviert die Termine, alternativ Vollzahlung. Buchungsseite EN/DE: neue FAQ „How do I pay?“ / „Wie bezahle ich?“, auch im FAQPage-Schema.
+- Datenschutzerklärung (EN/DE, Footer-Popups): Abschnitt 2 „Hosting“ mit GitHub Pages statt Cloudflare/Strato-Hosting; Strato nur Domain/DNS.
 
 ## 8. Offene Punkte
 
