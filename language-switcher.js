@@ -105,6 +105,17 @@
    * Gibt die URL der anderen Sprachversion zurück
    */
   function getAlternateLanguageUrl() {
+    // 1) Preferred: the page's own hreflang links (always correct for new pages)
+    const target = isGermanVersion() ? 'en' : 'de';
+    const alt = document.querySelector('link[rel="alternate"][hreflang="' + target + '"]');
+    if (alt && alt.href) {
+      try {
+        const u = new URL(alt.href, window.location.origin);
+        return u.pathname + u.search;
+      } catch (e) { /* fall through to the map */ }
+    }
+
+    // 2) Fallback: static map / folder convention
     const currentPath = normalizePath();
     
     console.log('🌍 Current path:', currentPath);
