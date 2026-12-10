@@ -16,7 +16,7 @@ links_to: /timor-leste-whale-season-2026-report.html, /timor-leste-blue-whale.ht
 
 ## What our logbook shows
 
-From 28 October to 23 November 2026 we went out daily from Dili and noted every species we saw. Per day on the water:
+In the 2026 season we went out daily from Dili and noted every species we saw. Per day on the water:
 
 | Species | Share of days |
 |---|---|

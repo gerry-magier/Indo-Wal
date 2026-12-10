@@ -76,7 +76,7 @@ Geprüft mit `python tools/check_site.py` (64 öffentliche Seiten): **0 Fehler**
 | Title ≤ 60 / Description ≤ 155 | ✔ außer den vier bewusst belassenen Titeln |
 | Keine doppelten Titles/Descriptions | ✔ |
 | Sitemap = alle indexierbaren Seiten, keine Stubs | ✔ (64 URLs) |
-| Alte URLs leiten weiter | ✔ per Stub; echte 301 nach Umstellung (OWNER-TODO C1) |
+| Alte URLs leiten weiter | ✔ per Stub (dauerhafte Lösung, da nur GitHub Pages; OWNER-TODO C1) |
 | Analytics erst nach Einwilligung | ✔ |
 | Keine erfundenen Fakten | ✔. Unbestätigtes steht nur als `TODO OWNER` im HTML-Kommentar. |
 | Lighthouse / Core Web Vitals | **Hier nicht ausführbar** (kein Browser in dieser Umgebung). Nach dem Deploy: PageSpeed Insights für `/`, `/timor-leste-blue-whale.html` und `/whale-watching-timor-leste.html`. Erwartung: besseres LCP durch WebP und Preload der Hero-Bilder. |
@@ -118,6 +118,12 @@ Geprüft mit `python tools/check_site.py` (64 öffentliche Seiten): **0 Fehler**
 | `tools/shell.py` | Gemeinsames Seitengerüst (Head, hreflang, Schema, Navigation) für neue Seiten |
 | `tools/build_legal_pages.py` | AGB-Seiten aus `agb*.html` |
 
-## 7. Offene Punkte
+## 7. Nachtrag 10.12.2026 (nach Rückmeldung)
 
-Siehe `OWNER-TODO.md`, vor allem **A1 (Gruppengröße/Richtlinien)**, **A2 (Impressum/AGB/Datenschutz)** und **C1 (echte 301 über Cloudflare)**.
+- Genauer Zeitraum der Saison 2026 auf allen Seiten entfernt (Fließtext, FAQ, Meta-Descriptions, Diagrammunterschriften, Zitierhinweis, Dataset `temporalCoverage` jetzt „2026“). Die Stat-Kachel im Saisonbericht zeigt stattdessen „18 % der Tage mit Pottwalen“. Die Prozente bleiben; eine Tagesanzahl steht weder auf der Seite noch im Quelltext.
+- Adresse überall „Immenstraße 13, 14542 Werder (Havel)“.
+- Kein Cloudflare: Die Weiterleitungs-Stubs bleiben dauerhaft.
+
+## 8. Offene Punkte
+
+Siehe `OWNER-TODO.md`, vor allem **A1 (Gruppengröße/Richtlinien)** und **A2 (AGB-Zahlungswege, Datenschutz: Cloudflare raus, GitHub Pages rein)**.

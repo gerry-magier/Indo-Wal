@@ -20,10 +20,10 @@ Auf der Seite steht weiter „höchstens fünf Gäste“ und „wir beide sind m
 Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseite EN/DE (Meta-Description, JSON-LD `eligibleQuantity maxValue 5`, Hero, Facts-Bar, Preis, FAQ, „Small groups“), Schwimm-Guide EN/DE, Startseite EN/DE („höchstens fünf Gäste“, Ticks), FAQ EN/DE, Hub, Richtlinien-Seite, Über uns, `script.js` (Texte im Buchungsformular, Zeilen um 574 und 839), `llms.txt`, Blog „Blue whales and culture“, Gäste-Dropdowns im Formular.
 
 ### A2. Impressum, AGB, Datenschutz (keine Rechtsberatung; bitte prüfen lassen)
-- **Adresse uneinheitlich:** `impressum.html` sagt „Immenstraße, 13, 14542 Werder (Havel)“, das alte Impressum-Popup im Footer sagt „Immenstraße 13, 14542 Glindow“. Eine Adresse festlegen.
-- **AGB:** Preise in Euro, auf der Seite aber primär US-Dollar; Rechtswahl Timor-Leste; „Zahlung sofort fällig“ (passt nicht zu einer Anzahlung, siehe B3). Die verbindlichen AGB stehen jetzt als eigene Seite unter `/terms.html` und `/de/reisebedingungen.html` (gebaut aus `agb*.html`). Die alte Kopie im Footer-Popup ist veraltet.
+- ~~Adresse uneinheitlich~~ **Erledigt:** überall „Immenstraße 13, 14542 Werder (Havel)“ (Impressum, Datenschutz, Footer-Popups, EN/DE).
+- **AGB:** Preise in Euro, auf der Seite aber primär US-Dollar; Rechtswahl Timor-Leste; „Zahlung sofort fällig“. Laut euch gibt es **Anzahlung oder sofortige Zahlung**, also sollten die AGB beide Wege nennen (siehe B3). Die verbindlichen AGB stehen jetzt als eigene Seite unter `/terms.html` und `/de/reisebedingungen.html` (gebaut aus `agb*.html`). Die alte Kopie im Footer-Popup ist veraltet.
 - **EU-OS-Plattform-Link** (Online-Streitbeilegung) im Footer-Impressum: Die Plattform wurde 2025 eingestellt, also Link entfernen oder ersetzen.
-- **Datenschutzerklärung** nennt Strato und Cloudflare als Hoster. Tatsächlich: **GitHub Pages** (Hosting), Strato (nur DNS/Domain), **Web3Forms** (Formular), **Google Analytics 4** (nur mit Einwilligung, jetzt wirklich erst nach Opt-in geladen), YouTube-Einbettungen (laden erst nach Klick). Die Schriften sind selbst gehostet, also kein Google Fonts. Bitte anpassen.
+- **Datenschutzerklärung** nennt Strato und Cloudflare als Hoster. Ihr nutzt kein Cloudflare (bestätigt), also Cloudflare-Abschnitt streichen. Tatsächlich: **GitHub Pages** (Hosting), Strato (nur DNS/Domain), **Web3Forms** (Formular), **Google Analytics 4** (nur mit Einwilligung, jetzt wirklich erst nach Opt-in geladen), YouTube-Einbettungen (laden erst nach Klick). Die Schriften sind selbst gehostet, also kein Google Fonts. Bitte anpassen.
 - USt-IdNr. im Impressum, falls vorhanden bzw. nötig.
 
 ### A3. Saisonbericht 2026
@@ -49,7 +49,7 @@ Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseit
 Boot (Typ, Länge, Motor), Sicherheitsausrüstung (Westen, Erste Hilfe, Funk, Sauerstoff?), Schatten/Dach, Toilette. Kommt auf Hub, Buchungsseite und in die Packliste.
 
 ### B3. Buchung und Zahlung (P3.7)
-- Anzahlung: ja/nein, wie hoch, wann der Rest fällig ist. (Die AGB sagen derzeit „sofort fällig“.)
+- Anzahlung **oder** sofortige Zahlung ist möglich (bestätigt). Offen: Höhe der Anzahlung und wann der Rest fällig ist; danach AGB und Buchungsseite anpassen.
 - Zahlungswege (Überweisung, Wise, PayPal, bar?).
 - Wetterregel: Was passiert bei Absage wegen Wetter: Ersatztag, Gutschrift, Erstattung?
 - Regel für Tage ohne Wale (es gibt keine Garantie; das sollte klar dastehen).
@@ -71,11 +71,8 @@ Jede Zeile der Monatstabelle bestätigen; Zeitraum der Nordwanderung (Juni–Aug
 
 ## C: Konten, Tracking, Off-Page
 
-### C1. Hosting und echte 301-Weiterleitungen (wichtig für SEO)
-GitHub Pages kann keine 301. Aktuell leiten HTML-Stubs mit Meta-Refresh und Canonical weiter (Google wertet das in der Regel wie eine Weiterleitung, aber nicht garantiert). Empfehlung, eine der beiden Optionen:
-1. **Cloudflare (kostenlos) vor GitHub Pages**: Nameserver bei Strato auf Cloudflare umstellen, dann unter *Rules → Redirect Rules → Bulk Redirects* die Datei `tools/cloudflare-redirects.csv` importieren.
-2. **Umzug zu Netlify oder Cloudflare Pages**: Die Datei `_redirects` im Repo wird dort direkt als 301 gelesen.
-Danach können die Stub-Dateien bleiben (schaden nicht) oder gelöscht werden.
+### C1. Weiterleitungen (bestätigt: nur Strato + GitHub Pages, kein Cloudflare)
+GitHub Pages kann keine echten 301. Die HTML-Weiterleitungsseiten (sofortiger Meta-Refresh, Canonical aufs Ziel, noindex) sind deshalb die **dauerhafte** Lösung; Google behandelt sie in der Praxis wie eine Weiterleitung. **Die Stub-Dateien nicht löschen.** `_redirects` und `tools/cloudflare-redirects.csv` liegen nur für einen eventuellen späteren Hosterwechsel bereit.
 
 ### C2. Google Analytics 4: Key Events markieren
 Neue Events (werden nur nach Cookie-Einwilligung gesendet):

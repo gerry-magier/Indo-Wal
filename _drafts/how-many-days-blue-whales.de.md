@@ -16,7 +16,7 @@ links_to: /de/timor-leste-walsaison-2026-bericht.html, /de/timor-leste-blue-whal
 
 ## Was unser Logbuch zeigt
 
-Vom 28. Oktober bis 23. November 2026 sind wir täglich ab Dili rausgefahren und haben jede Art notiert, die wir gesehen haben. Anteil der Tage auf dem Wasser:
+In der Saison 2026 sind wir täglich ab Dili rausgefahren und haben jede Art notiert, die wir gesehen haben. Anteil der Tage auf dem Wasser:
 
 | Art | Anteil der Tage |
 |---|---|
