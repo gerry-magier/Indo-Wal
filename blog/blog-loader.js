@@ -58,7 +58,7 @@ class BlogLoader {
       'agats-asmat-papua.html',
       'nabire-kaimana-whale-sharks.html',
       'raja-ampat-travel-stories.html',
-      'malaira-dengue-papua.html',
+      'malaria-dengue-papua.html',
     ];
   }
 

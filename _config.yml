@@ -1,0 +1,20 @@
+# GitHub Pages (Jekyll) build settings.
+# The site itself is plain static HTML. This file only keeps internal working
+# files out of the public website (they stay in the repository).
+exclude:
+  - "seo for claude"
+  - docs
+  - tools
+  - OWNER-TODO.md
+  - SEO-CHANGELOG.md
+  - content-plan.md
+  - README.md
+  - broken-german-tokens.txt
+  - fix_broken_german.py
+  - fix_broken_german2.py
+  - inspect_dash_codepoints.py
+  - generate-sitemap.ps1
+  - .venv
+  - .vscode
+  - .claude
+# Folders starting with "_" (e.g. _drafts) are never published by Jekyll.
