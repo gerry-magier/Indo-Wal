@@ -2578,3 +2578,17 @@ a:hover,
     height: 280px;
   }
 }
+
+/* ============================================================
+   SEO relaunch Dec 2026: navigation dropdown, <picture> wrapper
+   ============================================================ */
+picture{display:contents}
+.nav-dd{position:relative;display:inline-flex;align-items:center}
+.nav-dd > a{display:inline-flex;align-items:center;gap:.3rem}
+.nav-dd > a::after{content:"";width:.42em;height:.42em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-.15em) rotate(45deg);opacity:.6}
+.nav-dd-menu{position:absolute;top:100%;left:0;z-index:60;display:none;flex-direction:column;min-width:250px;padding:.4rem;margin-top:.2rem;background:#fff;border:1px solid rgba(15,29,38,.12);border-radius:10px;box-shadow:0 14px 34px rgba(15,29,38,.14)}
+.nav-dd-menu::before{content:"";position:absolute;left:0;right:0;top:-.6rem;height:.6rem}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu{display:flex}
+.nav-dd-menu a{display:block;white-space:nowrap}
+.mobile-inner a.mobile-sub{margin-left:1rem;font-size:.95em}
+.footer-social{display:inline-flex;align-items:center;gap:.35rem}
