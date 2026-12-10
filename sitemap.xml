@@ -1,195 +1,451 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://twinexpeditions.com/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/ueber-uns.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/about.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/asmat-expedition.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/asmat-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/asmat-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/asmat-expedition.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/agats-asmat-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/agats-asmat-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/agats-asmat-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/agats-asmat-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/dekai-korowai-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/dekai-korowai-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/dekai-korowai-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/dekai-korowai-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/jayapura-papua-arrival.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/jayapura-papua-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/jayapura-papua-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/jayapura-papua-arrival.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/labuan-bajo-worth-it.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/labuan-bajo-worth-it.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/labuan-bajo-worth-it.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/labuan-bajo-worth-it.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/lamalera-whaling-village-journey.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/lamalera-whaling-village-journey.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/lamalera-whaling-village-journey.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/lamalera-whaling-village-journey.html" />
   </url>
   <url>
-    <loc>https://twinexpeditions.com/blog/malaira-dengue-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://twinexpeditions.com/blog/malaria-dengue-papua.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/malaria-dengue-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/malaria-dengue-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/malaria-dengue-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/nabire-kaimana-whale-sharks.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/nabire-kaimana-whale-sharks.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/nabire-kaimana-whale-sharks.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/nabire-kaimana-whale-sharks.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/raja-ampat-travel-stories.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/raja-ampat-travel-stories.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/raja-ampat-travel-stories.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/raja-ampat-travel-stories.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/timor-leste-arrival.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/timor-leste-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/timor-leste-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/timor-leste-arrival.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blog/timor-leste-blue-whales-and-culture.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/timor-leste-blue-whales-and-culture.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/timor-leste-blue-whales-and-culture.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/timor-leste-blue-whales-and-culture.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/blue-whale-swimming-timor-leste.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blue-whale-swimming-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blauwale-schwimmen-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blue-whale-swimming-timor-leste.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/contact.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/contact.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/anreise-dili.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/getting-to-dili.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/anreise-dili.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/getting-to-dili.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/asmat-expedition.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/asmat-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/asmat-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/asmat-expedition.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blauwale-schwimmen-timor-leste.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blue-whale-swimming-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blauwale-schwimmen-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blue-whale-swimming-timor-leste.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/agats-asmat-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/agats-asmat-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/agats-asmat-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/agats-asmat-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/dekai-korowai-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/dekai-korowai-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/dekai-korowai-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/dekai-korowai-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/jayapura-papua-arrival.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/jayapura-papua-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/jayapura-papua-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/jayapura-papua-arrival.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/labuan-bajo-worth-it.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/labuan-bajo-worth-it.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/labuan-bajo-worth-it.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/labuan-bajo-worth-it.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/lamalera-whaling-village-journey.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/lamalera-whaling-village-journey.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/lamalera-whaling-village-journey.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/lamalera-whaling-village-journey.html" />
   </url>
   <url>
-    <loc>https://twinexpeditions.com/de/blog/malaira-dengue-papua.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://twinexpeditions.com/de/blog/malaria-dengue-papua.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/malaria-dengue-papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/malaria-dengue-papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/malaria-dengue-papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/nabire-kaimana-whale-sharks.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/nabire-kaimana-whale-sharks.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/nabire-kaimana-whale-sharks.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/nabire-kaimana-whale-sharks.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/raja-ampat-travel-stories.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/raja-ampat-travel-stories.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/raja-ampat-travel-stories.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/raja-ampat-travel-stories.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/timor-leste-arrival.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/timor-leste-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/timor-leste-arrival.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/timor-leste-arrival.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/blog/timor-leste-blue-whales-and-culture.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/blog/timor-leste-blue-whales-and-culture.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/blog/timor-leste-blue-whales-and-culture.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/blog/timor-leste-blue-whales-and-culture.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/contact.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/contact.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/faq.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/faq.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/flores.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/flores.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/flores.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/flores.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/impressum.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/impressum.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/korowai-expedition.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/korowai-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/korowai-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/korowai-expedition.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/nabire-walhaie.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/nabire-whale-shark-swimming.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/nabire-walhaie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/nabire-whale-shark-swimming.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/papua.html</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/papua.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/pottwale-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/sperm-whales-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/pottwale-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/sperm-whales-timor-leste.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/privacy.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/privacy.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/reisebedingungen.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/reisebedingungen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/terms.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/timor-leste-blue-whale.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-blue-whale.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-blue-whale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-blue-whale.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/timor-leste-walsaison-2026-bericht.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-whale-season-2026-report.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-walsaison-2026-bericht.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-whale-season-2026-report.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/de/timor-leste-walsaison.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-whale-season.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-walsaison.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-whale-season.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/ueber-uns.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/ueber-uns.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/about.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/wale-beobachten-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/whale-watching-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/wale-beobachten-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/whale-watching-timor-leste.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/whale-watching-richtlinien-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/whale-watching-guidelines-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/whale-watching-richtlinien-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/whale-watching-guidelines-timor-leste.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/de/wo-mit-blauwalen-schwimmen.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/where-to-swim-with-blue-whales.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/wo-mit-blauwalen-schwimmen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/where-to-swim-with-blue-whales.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/faq.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/faq.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/flores.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/flores.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/flores.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/flores.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/getting-to-dili.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/getting-to-dili.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/anreise-dili.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/getting-to-dili.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/impressum.html</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/impressum.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/korowai-expedition.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/korowai-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/korowai-expedition.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/korowai-expedition.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/nabire-whale-shark-swimming.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/nabire-whale-shark-swimming.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/nabire-walhaie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/nabire-whale-shark-swimming.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/papua.html</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/papua.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/papua.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/papua.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/privacy.html</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/privacy.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/sperm-whales-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/sperm-whales-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/pottwale-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/sperm-whales-timor-leste.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/terms.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/reisebedingungen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/terms.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/timor-leste-blue-whale.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-blue-whale.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-blue-whale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-blue-whale.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/timor-leste-whale-season-2026-report.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-whale-season-2026-report.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-walsaison-2026-bericht.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-whale-season-2026-report.html" />
   </url>
   <url>
     <loc>https://twinexpeditions.com/timor-leste-whale-season.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/timor-leste-whale-season.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/timor-leste-walsaison.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/timor-leste-whale-season.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/whale-watching-guidelines-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/whale-watching-guidelines-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/whale-watching-richtlinien-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/whale-watching-guidelines-timor-leste.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/whale-watching-timor-leste.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/whale-watching-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/wale-beobachten-timor-leste.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/whale-watching-timor-leste.html" />
+  </url>
+  <url>
+    <loc>https://twinexpeditions.com/where-to-swim-with-blue-whales.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://twinexpeditions.com/where-to-swim-with-blue-whales.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://twinexpeditions.com/de/wo-mit-blauwalen-schwimmen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://twinexpeditions.com/where-to-swim-with-blue-whales.html" />
   </url>
 </urlset>
