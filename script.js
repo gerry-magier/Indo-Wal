@@ -469,6 +469,7 @@
         if (btn) {
           e.preventDefault();
           openModal(btn.dataset.mode || 'contact');
+          if (window.twinTrack) window.twinTrack('open_request_form', { request_mode: btn.dataset.mode || 'contact' });
         }
 
       });
@@ -724,6 +725,9 @@
 
             const n = daysBetweenInclusive(state.start, state.end);
             const maxDays = getMaxSelectionDays();
+            if (n <= maxDays && window.twinTrack) {
+              window.twinTrack('select_dates', { calendar: prefix, days: n, start_month: state.start.getMonth() + 1 });
+            }
             if (n > maxDays) {
               const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
               showToast(isGerman ? `Maximal ${maxDays} Tage. Bitte wähle einen kürzeren Zeitraum.` : `Maximum ${maxDays} days. Please choose a shorter range.`);
@@ -1253,6 +1257,7 @@
           const result = await response.json();
 
           if (result.success) {
+            if (window.twinTrack) window.twinTrack('generate_lead', { request_mode: mode, form: 'request' });
             requestForm.reset();
             setMode(mode);
             const formSel = $('#tourPersons');

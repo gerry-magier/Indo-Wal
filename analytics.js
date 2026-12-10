@@ -99,6 +99,25 @@
     window.gtag('event', name, params || {});
   };
 
+  /**
+   * Contact clicks (delegated, so links in the navbar/footer partials and the
+   * floating WhatsApp button count too). Only the channel and where on the page
+   * the link sits are sent, no personal data. GA4 adds the page URL itself.
+   */
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var where = a.classList.contains('wa-float') ? 'floating_button'
+      : (a.closest('footer, #footer-placeholder') ? 'footer'
+      : (a.closest('nav, #navbar-placeholder') ? 'navigation' : 'content'));
+    if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(href)) {
+      window.twinTrack('contact_whatsapp', { link_location: where });
+    } else if (/^mailto:/i.test(href)) {
+      window.twinTrack('contact_email', { link_location: where });
+    }
+  }, true);
+
   if (getAnalyticsConsent()) {
     applyConsent(true);
   }
