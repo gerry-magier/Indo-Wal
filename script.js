@@ -504,6 +504,14 @@
           if (ic) ic.textContent = expanded ? '+' : '−';
         });
       });
+      // open an accordion item when a link points straight at it (e.g. #guidelines)
+      const openFromHash = () => {
+        const id = decodeURIComponent(location.hash.slice(1));
+        const target = id && document.getElementById(id);
+        if (target && target.classList.contains('faq-q') && target.getAttribute('aria-expanded') !== 'true') target.click();
+      };
+      openFromHash();
+      window.addEventListener('hashchange', openFromHash);
     }
 
     function initImageSlider() {

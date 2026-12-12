@@ -582,6 +582,52 @@ body.tx :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border
 .tx .closer p.eyebrow{font-size:.78rem;margin:0 0 1rem}
 .tx .home-hero h1{max-width:16ch;font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:1.03}
 .tx .home-hero .hero-media img{object-position:center 40%}
+
+/* video hero (blue whale swimming guide; logic in /hero-video.js)
+   fills the screen below the sticky header (67px on phones, 81px from 768px), text at the bottom */
+.tx .page-head-video{--hdr:81px;display:flex;align-items:flex-end;min-height:calc(100vh - var(--hdr));min-height:calc(100svh - var(--hdr))}
+@media (max-width:767px){.tx .page-head-video{--hdr:67px}}
+.tx .page-head-video img,
+.tx .page-head-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1}
+.tx .page-head-video video{opacity:0;transition:opacity .6s ease}
+.tx .page-head-video video.is-playing{opacity:1}
+.tx .page-head-video::after{content:"";position:absolute;inset:0;pointer-events:none;
+  /* light at the top, darker behind the bottom-left text so it stays readable on bright frames (white boat, whale) */
+  background:linear-gradient(180deg,rgba(0,20,40,.25) 0%,rgba(0,20,40,0) 25%,rgba(0,20,40,0) 40%,rgba(0,20,40,.72) 100%),
+             linear-gradient(90deg,rgba(0,20,40,.45) 0%,rgba(0,20,40,0) 65%)}
+.tx .page-head-video .w{z-index:1;text-shadow:0 1px 18px rgba(0,20,40,.45)}
+@media (prefers-reduced-motion:reduce){.tx .page-head-video video{display:none}}
+.tx .page-head-video .btn{text-shadow:none}
+
+/* swimming guide: media-first layout (helpers, only used there). Photos keep their native ratio. */
+.tx .swim-hero-btns{margin-top:1.8rem}
+.tx .sw-mosaic{display:grid;grid-template-columns:1fr 1.125fr;gap:1rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.tx .sw-mosaic figure{margin:0}
+.tx .sw-mosaic .ph{aspect-ratio:3/2}
+.tx .sw-mosaic .sw-m-tall{grid-row:span 2;aspect-ratio:auto;height:100%}
+@media (max-width:760px){.tx .sw-mosaic{grid-template-columns:1fr}.tx .sw-mosaic .sw-m-tall{grid-row:auto;aspect-ratio:2/3;height:auto}}
+.tx .sw-rules{grid-template-columns:repeat(3,1fr);margin-top:clamp(2.5rem,5vw,3.5rem)}
+@media (max-width:860px){.tx .sw-rules{grid-template-columns:1fr}}
+.tx .sw-cards{list-style:none;margin:clamp(2.5rem,5vw,3.5rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,2.5rem)}
+.tx .sw-cards figure{margin:0 0 1.3rem;aspect-ratio:3/2}
+.tx .sw-cards .t{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--accent-ink);margin-bottom:.3rem}
+.tx .sw-cards h3{font-size:1.3rem;margin:0 0 .5rem}
+.tx .sw-cards p{margin:0;color:var(--ink-2);font-size:.97rem;line-height:1.65}
+@media (max-width:860px){.tx .sw-cards{grid-template-columns:1fr}}
+.tx .sw-species{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.tx .sw-species figure{margin:0;aspect-ratio:3/2}
+@media (max-width:860px){.tx .sw-species{grid-template-columns:1fr 1fr}}
+.tx .sw-break{margin:0;line-height:0}
+.tx .sw-break img{display:block;width:100%;height:auto}
+.tx .sw-ph{aspect-ratio:3/2;margin:0}
+.tx .sw-list{margin:1.8rem 0 0}
+.tx .sw-list > div{border-top:1px solid var(--line);padding:1rem 0}
+.tx .sw-list > div:last-child{border-bottom:1px solid var(--line)}
+.tx .sw-list dt{font-family:var(--serif);font-size:1.15rem;color:var(--ink);margin:0 0 .3rem}
+.tx .sw-list dd{margin:0;color:var(--ink-2);font-size:.97rem;line-height:1.65}
+.tx .sw-offer{margin:0}
+.tx .faq-a p{margin:0 0 .8rem}
+.tx .faq-a p:last-child{margin-bottom:0}
 .tx .exp-meta{margin:0 0 .6rem;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
 .tx .exp-feature h3,.tx .exp-card h3{font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.1;margin:0 0 .8rem}
 .tx .exp-feature h3 a,.tx .exp-card h3 a{color:inherit;text-decoration:none}
