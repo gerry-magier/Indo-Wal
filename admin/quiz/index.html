@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Blue Whale Challenge · Analytics</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/assets/quiz/admin/bwq-admin.css" />
+  <script type="module" src="/assets/quiz/admin/bwq-admin.js"></script>
+</head>
+<body class="adm">
+  <header class="adm-head">
+    <div class="adm-wrap adm-head-in">
+      <div>
+        <p class="adm-eyebrow">Twin Expeditions · internal</p>
+        <h1>Blue Whale Challenge analytics</h1>
+      </div>
+      <div class="adm-user" data-user hidden>
+        <span data-user-email></span>
+        <button type="button" class="adm-btn adm-btn-ghost" data-logout>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="adm-wrap" id="main">
+    <section class="adm-card adm-login" data-login hidden aria-labelledby="login-title">
+      <h2 id="login-title">Sign in</h2>
+      <p class="adm-muted">Only accounts listed as quiz admins in the database can see data. Access is checked on the server for every request.</p>
+      <form data-login-form>
+        <label>Email<input type="email" name="email" autocomplete="username" required /></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" required /></label>
+        <button class="adm-btn" type="submit">Sign in</button>
+        <p class="adm-error" data-login-error aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="adm-card" data-notconfigured hidden>
+      <h2>Backend not configured</h2>
+      <p class="adm-muted">Fill in <code>supabaseUrl</code> and <code>anonKey</code> in <code>assets/quiz/bwq-config.js</code>. Setup steps: <code>docs/blue-whale-challenge.md</code>.</p>
+    </section>
+
+    <div data-app hidden>
+      <form class="adm-filters" data-filters aria-label="Filters">
+        <label>Period
+          <select name="preset">
+            <option value="today">Today</option>
+            <option value="7">Last 7 days</option>
+            <option value="30" selected>Last 30 days</option>
+            <option value="90">Last 90 days</option>
+            <option value="all">All time</option>
+            <option value="custom">Custom range</option>
+          </select>
+        </label>
+        <label data-custom hidden>From<input type="date" name="from" /></label>
+        <label data-custom hidden>To<input type="date" name="to" /></label>
+        <label>Language
+          <select name="language">
+            <option value="">All languages</option>
+            <option value="en">English</option>
+            <option value="de">German</option>
+          </select>
+        </label>
+        <label>Time zone<select name="tz" data-tz></select></label>
+        <button class="adm-btn" type="submit">Apply</button>
+        <span class="adm-status" data-status aria-live="polite"></span>
+      </form>
+
+      <p class="adm-note">Counts are <strong>quiz sessions</strong>, not people. Without identifying visitors, one person playing twice counts as two sessions. Unfinished sessions count as <em>abandoned</em> after <span data-abandon>30</span> minutes without activity, before that as <em>active</em>. Only visitors who accepted statistics in the cookie banner are recorded.</p>
+
+      <section aria-labelledby="kpi-title">
+        <h2 id="kpi-title" class="adm-h2">Overview</h2>
+        <div class="adm-kpis" data-kpis></div>
+      </section>
+
+      <section class="adm-card" aria-labelledby="daily-title">
+        <div class="adm-card-head">
+          <h2 id="daily-title">Starts and completions per day</h2>
+          <div class="adm-legend"><span class="k k-1"></span>Starts <span class="k k-2"></span>Completions</div>
+        </div>
+        <div class="adm-chart" data-daily></div>
+        <details class="adm-table-toggle"><summary>Show as table</summary><div data-daily-table></div></details>
+      </section>
+
+      <div class="adm-grid-2">
+        <section class="adm-card" aria-labelledby="funnel-title">
+          <h2 id="funnel-title">Completion funnel</h2>
+          <p class="adm-muted">How many sessions answered each question.</p>
+          <div data-funnel></div>
+        </section>
+        <section class="adm-card" aria-labelledby="status-title">
+          <h2 id="status-title">Sessions by status, language and device</h2>
+          <div data-breakdown></div>
+        </section>
+      </div>
+
+      <section aria-labelledby="q-title">
+        <h2 id="q-title" class="adm-h2">Questions</h2>
+        <p class="adm-muted">Distribution: estimates grouped by how far they were from the reference (×&nbsp;=&nbsp;multiple of the reference). The middle bar is within 0.8–1.25×.</p>
+        <div class="adm-questions" data-questions></div>
+      </section>
+
+      <section class="adm-card" aria-labelledby="sessions-title">
+        <div class="adm-card-head">
+          <h2 id="sessions-title">Sessions</h2>
+          <label class="adm-inline">Status
+            <select data-session-status>
+              <option value="">All</option>
+              <option value="completed">Completed</option>
+              <option value="active">Active</option>
+              <option value="abandoned">Abandoned</option>
+            </select>
+          </label>
+        </div>
+        <div class="adm-scroll"><table class="adm-table" data-sessions></table></div>
+        <div class="adm-pager"><button type="button" class="adm-btn adm-btn-ghost" data-prev>Previous</button><span data-page></span><button type="button" class="adm-btn adm-btn-ghost" data-next>Next</button></div>
+        <div class="adm-detail" data-detail hidden></div>
+      </section>
+
+      <section class="adm-card" aria-labelledby="export-title">
+        <h2 id="export-title">CSV export</h2>
+        <p class="adm-muted">Uses the filters above (period, language, time zone).</p>
+        <div class="adm-btn-row">
+          <button type="button" class="adm-btn adm-btn-ghost" data-export="sessions">Sessions</button>
+          <button type="button" class="adm-btn adm-btn-ghost" data-export="answers">Answers</button>
+          <button type="button" class="adm-btn adm-btn-ghost" data-export="daily">Daily statistics</button>
+          <button type="button" class="adm-btn adm-btn-ghost" data-export="questions">Question statistics</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div class="adm-tip" data-tip role="tooltip" hidden></div>
+</body>
+</html>

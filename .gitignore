@@ -4,3 +4,6 @@ assets/Fotos season 2026/
 # Local Python environment for image processing (not part of the website)
 .venv/
 __pycache__/
+
+# Node is only used for tests (npm test)
+node_modules/

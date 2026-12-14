@@ -1,0 +1,14 @@
+{
+  "name": "twinexpeditions-site",
+  "private": true,
+  "description": "Static site (GitHub Pages). Node is only used for tests; nothing here is deployed.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "test:quiz": "node --test tests/quiz/",
+    "test:e2e": "node tests/e2e/quiz.e2e.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  }
+}

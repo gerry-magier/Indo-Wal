@@ -30,6 +30,8 @@
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/style.css" />
   <link rel="stylesheet" href="/brand.css" />
+  <link rel="stylesheet" href="/assets/quiz/bwq.css" />
+  <script type="module" src="/assets/quiz/bwq-app.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -200,6 +202,49 @@
           </dl>
         </div>
       </div>
+    </section>
+
+    <!-- BLUE WHALE CHALLENGE (assets/quiz, docs/blue-whale-challenge.md) -->
+    <section class="bwq" id="blue-whale-challenge" aria-labelledby="bwq-title">
+      <div class="bwq-stage" data-bwq-stage>
+        <picture class="bwq-bg"><source type="image/webp" srcset="/assets/optimized/tauchen-quiz-1300.webp 1300w, /assets/optimized/tauchen-quiz-2121.webp 2121w" sizes="100vw" /><img src="/assets/optimized/tauchen-quiz-2121.jpg" srcset="/assets/optimized/tauchen-quiz-1300.jpg 1300w, /assets/optimized/tauchen-quiz-2121.jpg 2121w" sizes="100vw" width="2121" height="1414" alt="" loading="lazy" decoding="async" /></picture>
+        <div class="bwq-intro" data-bwq-intro>
+          <div class="w bwq-intro-body">
+            <div class="bwq-intro-copy">
+              <p class="eyebrow">The ocean's greatest giant</p>
+              <h2 id="bwq-title">How well do you know the blue whale?</h2>
+              <p class="bwq-lead">You may know that blue whales are enormous. But how much do you really know about the giants that migrate through the waters of Timor-Leste?</p>
+              <p class="bwq-lead">Put your intuition to the test and discover the extraordinary biology of the pygmy blue whale.</p>
+              <p class="bwq-meta">9 questions · 2–3 minutes · No multiple choice</p>
+              <button class="btn btn-primary bwq-start" type="button" data-bwq-start hidden>Take the challenge</button>
+              <noscript><p class="bwq-noscript">The challenge needs JavaScript. Switch it on to play.</p></noscript>
+            </div>
+          </div>
+        </div>
+        <div class="bwq-app" data-bwq-app hidden></div>
+      </div>
+      <div class="bwq-finale" data-bwq-finale hidden>
+        <div class="bwq-finale-grid">
+          <figure class="bwq-finale-media"><picture><source type="image/webp" srcset="/assets/optimized/timor-2026/freediver-above-blue-whale-800.webp 533w, /assets/optimized/timor-2026/freediver-above-blue-whale.webp 1066w, /assets/optimized/timor-2026/freediver-above-blue-whale-2400.webp 1600w" sizes="(max-width:860px) 100vw, 46vw" /><img src="/assets/optimized/timor-2026/freediver-above-blue-whale.jpg" srcset="/assets/optimized/timor-2026/freediver-above-blue-whale-800.jpg 533w, /assets/optimized/timor-2026/freediver-above-blue-whale.jpg 1066w, /assets/optimized/timor-2026/freediver-above-blue-whale-2400.jpg 1600w" sizes="(max-width:860px) 100vw, 46vw" width="1066" height="1599" alt="Freediver floating above a pygmy blue whale off Timor-Leste" loading="lazy" decoding="async" /></picture></figure>
+          <div class="bwq-finale-copy">
+            <p class="eyebrow">Beyond the numbers</p>
+            <h2>Some things can't be measured in numbers.</h2>
+            <p>You now know a little more about the largest animal on Earth. But no number can prepare you for the feeling of floating beside one.</p>
+            <p class="bwq-finale-coda">Experience it for yourself in Timor-Leste.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="/timor-leste-blue-whale.html" data-bwq-cta>Discover our blue whale expeditions</a>
+              <button class="bwq-again" type="button" data-bwq-again>Play again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bwq-foot">
+        <div class="w">
+          <details class="bwq-sources" data-bwq-sources><summary>Scientific sources &amp; method</summary></details>
+          <p class="bwq-privacy" data-bwq-privacy></p>
+        </div>
+      </div>
+      <div class="bwq-sr" aria-live="polite" aria-atomic="true" data-bwq-live></div>
     </section>
 
     <!-- IMAGE BREAK -->

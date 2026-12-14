@@ -17,4 +17,9 @@ exclude:
   - .venv
   - .vscode
   - .claude
+  - supabase
+  - tests
+  - node_modules
+  - package.json
+  - package-lock.json
 # Folders starting with "_" (e.g. _drafts) are never published by Jekyll.
