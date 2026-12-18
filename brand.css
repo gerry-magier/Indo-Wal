@@ -234,6 +234,28 @@ body.tx :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border
 .tx .offer-note{margin-top:1.5rem;color:var(--ink-2);max-width:70ch}
 @media (max-width:760px){.tx .offers{grid-template-columns:1fr}}
 
+/* ---------- featured Open Trip date ---------- */
+.tx .ot-feature{position:relative;overflow:hidden;background:var(--ocean);color:#fff;border-radius:var(--r);padding:clamp(1.8rem,3.5vw,2.8rem);margin:0 0 1.5rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;scroll-margin-top:6rem}
+.tx .ot-feature::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--accent)}
+.tx .ot-badge{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:.4rem .75rem;border-radius:999px;margin-bottom:1.1rem}
+.tx .ot-feature h3{font-size:clamp(1.7rem,3.2vw,2.4rem);color:#fff;margin:0 0 .6rem;line-height:1.1}
+.tx .ot-sub{color:#c3d0d7;margin:0 0 1.4rem;max-width:46ch}
+.tx .ot-price{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3rem);line-height:1.05;margin:0;color:#fff}
+.tx .ot-price span{display:block;font-family:var(--sans);font-size:.95rem;color:#c3d0d7;margin-top:.45rem}
+.tx .ot-side{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:clamp(1.2rem,2.5vw,1.8rem)}
+.tx .ot-spots{display:flex;gap:.55rem}
+.tx .ot-guest{width:clamp(28px,4vw,38px);height:auto;fill:#fff}
+.tx .ot-guest.taken{fill:#e2463a}
+.tx .ot-spots-text{margin:0;color:#c3d0d7;font-size:.95rem}
+.tx .ot-spots-text strong{color:#fff;font-weight:600}
+.tx .ot-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.3rem}
+.tx .ot-incl-link{color:#fff;font-size:.92rem;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:.25em}
+.tx .ot-incl-link:hover{text-decoration-color:#fff}
+@media (max-width:760px){.tx .ot-feature{grid-template-columns:1fr}}
+.tx .ot-pill{display:inline-flex;align-items:center;gap:.55rem;margin-bottom:1.1rem;padding:.45rem .9rem .45rem .45rem;border-radius:999px;background:rgba(11,39,53,.55);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:.88rem;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tx .ot-pill b{background:var(--accent);color:#fff;font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .6rem;border-radius:999px}
+.tx .ot-pill:hover{background:rgba(11,39,53,.75)}
+
 /* ---------- booking / calendar ---------- */
 .tx .book{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start}
 @media (max-width:900px){.tx .book{grid-template-columns:1fr}}
@@ -261,6 +283,9 @@ body.tx :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border
 .tx .cal-legend i{width:14px;height:14px;border-radius:2px;border:1px solid var(--line);display:inline-block}
 .tx .cal-legend i.sel{background:var(--ocean);border-color:var(--ocean)}
 .tx .cal-legend i.bk{background:repeating-linear-gradient(135deg,#eef0f1 0 3px,#dfe4e6 3px 6px)}
+.tx .cell.ot{border:2px solid var(--accent);color:var(--accent-ink);font-weight:600}
+.tx .cell.ot.selected{background:var(--accent);border-color:var(--accent);color:#fff}
+.tx .cal-legend i.ot{border:2px solid var(--accent);background:#fff}
 .tx .cal-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
 
 /* ---------- included ---------- */

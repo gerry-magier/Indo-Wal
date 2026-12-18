@@ -377,23 +377,23 @@
 
       if (requestTitle) {
         requestTitle.textContent = isGerman
-          ? (isShared ? 'Shared Trip vormerken' : (isContact ? 'Frage stellen' : 'Expedition anfragen'))
-          : (isShared ? 'Join Shared Trip / Join waitlist' : (isContact ? 'Ask a question' : 'Request expedition'));
+          ? (isShared ? 'Open Trip anfragen' : (isContact ? 'Frage stellen' : 'Expedition anfragen'))
+          : (isShared ? 'Join an Open Trip' : (isContact ? 'Ask a question' : 'Request expedition'));
       }
       if (requestSubtitle) {
         requestSubtitle.textContent = isGerman
           ? (isShared
-            ? 'Nenne uns deine Wunschmonate und Gruppengröße. Wir informieren dich über Shared-Termine und setzen dich auf die Interessentenliste.'
+            ? 'Frag einen Platz im Open Trip vom 27. bis 31. Oktober 2027 an oder nenn uns deinen Wunschtermin für die Warteliste.'
             : (isContact
               ? 'Frag uns alles. Wir antworten klar und sagen ehrlich, ob die Reise zu euch passt.'
               : 'Schickt eine unverbindliche Anfrage. Wir antworten mit Verfügbarkeit und einer ehrlichen Einschätzung. Ein Vertrag entsteht erst, wenn ihr unser Angebot annehmt.'))
           : (isShared
-            ? 'Tell us your preferred months and group size. We will share available dates and add you to the interested-traveler list.'
+            ? 'Request a spot on the Open Trip from 27 to 31 October 2027, or tell us your preferred dates for the waitlist.'
             : (isContact
               ? 'Ask us anything. We’ll answer clearly and let you know whether the trip is right for you.'
               : 'Send a no-obligation inquiry. We’ll reply with availability and an honest assessment. No contract is formed until you accept our offer. Payment is due within 5 business days.'));
       }
-      if (submitBtn) submitBtn.textContent = isGerman ? (isShared ? 'Für Shared Trip vormerken' : (isContact ? 'Senden' : 'Anfrage senden')) : (isShared ? 'Join waitlist' : (isContact ? 'Send' : 'Send request'));
+      if (submitBtn) submitBtn.textContent = isGerman ? (isShared ? 'Open Trip anfragen' : (isContact ? 'Senden' : 'Anfrage senden')) : (isShared ? 'Request my spot' : (isContact ? 'Send' : 'Send request'));
       if (agbWrap) agbWrap.hidden = isContact;
 
       if (startHint) startHint.textContent = isGerman ? (isShared ? '(Wunschdatum optional)' : (isContact ? '(optional bei Fragen)' : '(erforderlich für Anfragen)')) : (isShared ? '(preferred date optional)' : (isContact ? '(optional for questions)' : '(required for requests)'));
@@ -468,6 +468,9 @@
         const btn = e.target.closest('[data-open-request]');
         if (btn) {
           e.preventDefault();
+          if (btn.dataset.start && btn.dataset.end && typeof presetDates === 'function') {
+            presetDates(btn.dataset.start, btn.dataset.end);
+          }
           openModal(btn.dataset.mode || 'contact');
           if (window.twinTrack) window.twinTrack('open_request_form', { request_mode: btn.dataset.mode || 'contact' });
         }
@@ -569,6 +572,18 @@
       usd: { 1: 1250, 2: 2500, 3: 3750, 4: 5000, 5: 6250 }
     };
     const SHARED_PRICE_PER_PERSON_PER_DAY = 300;
+    // Fixed Open Trip dates (inclusive). Shown with an accent border in the calendar.
+    const OPEN_TRIPS = [
+      { start: new Date(2027, 9, 27), end: new Date(2027, 9, 31) }
+    ];
+
+    function findOpenTrip(d) {
+      return OPEN_TRIPS.find((t) => d >= t.start && d <= t.end) || null;
+    }
+
+    function isOpenTripSelection() {
+      return !!(state.start && state.end && OPEN_TRIPS.some((t) => sameDay(t.start, state.start) && sameDay(t.end, state.end)));
+    }
 
     function formatSharedPrice(days, isGerman) {
       const locale = isGerman ? 'de-DE' : 'en-US';
@@ -705,6 +720,13 @@
           continue;
         }
 
+        if (findOpenTrip(d)) {
+          cell.classList.add('ot');
+          cell.title = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de')
+            ? 'Open Trip 27.–31. Oktober 2027'
+            : 'Open Trip 27–31 October 2027';
+        }
+
         if (isBlockedDate(d)) {
           cell.classList.add('blocked');
           cell.title = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de')
@@ -834,9 +856,11 @@
       if (isSharedRequest) {
         const sharedTotal = SHARED_PRICE_PER_PERSON_PER_DAY * nDays;
         price.textContent = formatSharedPrice(nDays, isGerman);
-        total.textContent = isGerman
-          ? 'Der Termin ist ein Wunschzeitraum; die konkreten Shared-Trip-Tage werden noch bekannt gegeben.'
-          : 'These are preferred dates; the specific Shared Trip dates will be announced later.';
+        total.textContent = isOpenTripSelection()
+          ? (isGerman ? 'Fester Open-Trip-Termin, noch 4 von 5 Plätzen frei.' : 'Fixed Open Trip date, 4 of 5 spots still available.')
+          : (isGerman
+            ? 'Das ist ein Wunschzeitraum. Wir melden uns, sobald es dafür einen Open Trip gibt.'
+            : 'These are preferred dates. We will let you know as soon as there is an Open Trip for them.');
         updateSummary({ nDays, usd: sharedTotal, shared: true });
         return;
       }
@@ -903,6 +927,21 @@
       tourStart.value = state.start ? formatDateInput(state.start, tourStart) : '';
       tourEnd.value = state.end ? formatDateInput(state.end, tourEnd) : '';
       updateEndDateConstraints();
+    }
+
+    // Pre-select a fixed date range (e.g. an Open Trip) before the request modal opens.
+    function presetDates(startIso, endIso) {
+      const start = parseDateInput(startIso);
+      const end = parseDateInput(endIso);
+      if (!start || !end) return;
+      state.start = start;
+      state.end = end;
+      state.year = start.getFullYear();
+      state.month = start.getMonth();
+      syncFormDates();
+      updateMeta('main');
+      updateMeta('booking');
+      renderAllCalendars();
     }
 
     function isSeasonDate(date) {
@@ -1288,7 +1327,7 @@
           if (submit) {
             submit.disabled = false;
             const isGerman = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de');
-            submit.textContent = oldText || (isGerman ? (mode === 'shared' ? 'Für Shared Trip vormerken' : (mode === 'contact' ? 'Senden' : 'Anfrage senden')) : (mode === 'shared' ? 'Join waitlist' : (mode === 'contact' ? 'Send' : 'Send request')));
+            submit.textContent = oldText || (isGerman ? (mode === 'shared' ? 'Open Trip anfragen' : (mode === 'contact' ? 'Senden' : 'Anfrage senden')) : (mode === 'shared' ? 'Request my spot' : (mode === 'contact' ? 'Send' : 'Send request')));
           }
         }
       });
