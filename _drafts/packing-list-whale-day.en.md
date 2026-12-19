@@ -5,7 +5,7 @@ proposed_url: /what-to-pack-whale-day-timor-leste.html
 hreflang_de: /de/packliste-waltag-timor-leste.html
 title: "What to Pack for a Whale Day in Timor-Leste"   # 44 characters
 description: "Packing list for a blue whale day off Dili: what we provide on the boat, what you should bring, and what you can leave at the hotel."   # 133 characters
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article
 links_to: /timor-leste-blue-whale.html, /getting-to-dili.html, /blue-whale-swimming-timor-leste.html#prepare
 ---

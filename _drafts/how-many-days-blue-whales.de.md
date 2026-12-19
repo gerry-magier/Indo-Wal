@@ -5,7 +5,7 @@ proposed_url: /de/wie-viele-tage-blauwale-timor-leste.html
 hreflang_en: /how-many-days-blue-whales-timor-leste.html
 title: "Wie viele Tage für Blauwale in Timor-Leste buchen?"   # 50 Zeichen
 description: "Was unser Logbuch 2026 über die Planung von Blauwal-Tagen in Timor-Leste sagt: Sichtungsquoten, Tage ohne Wale und warum wir mindestens drei Tage empfehlen."   # 155 Zeichen
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article + FAQPage
 links_to: /de/timor-leste-walsaison-2026-bericht.html, /de/timor-leste-blue-whale.html#availability, /de/wale-beobachten-timor-leste.html
 ---

@@ -5,7 +5,7 @@ proposed_url: /de/packliste-waltag-timor-leste.html
 hreflang_en: /what-to-pack-whale-day-timor-leste.html
 title: "Packliste für einen Waltag in Timor-Leste"   # 41 Zeichen
 description: "Packliste für einen Blauwal-Tag vor Dili: was wir auf dem Boot stellen, was du mitbringen solltest und was im Hotel bleiben kann."   # 128 Zeichen
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article
 links_to: /de/timor-leste-blue-whale.html, /de/anreise-dili.html, /de/blauwale-schwimmen-timor-leste.html
 ---

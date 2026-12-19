@@ -18,7 +18,7 @@
   {
     "@context": "https://schema.org",
     "@graph": [
-      {"@type": "Organization", "@id": "https://twinexpeditions.com/#organization", "name": "Twin Expeditions", "legalName": "Twin Adventures GbR", "url": "https://twinexpeditions.com/", "logo": {"@type": "ImageObject", "url": "https://twinexpeditions.com/assets/favicon.png", "width": 500, "height": 500}, "description": "Private expeditions in Timor-Leste and Indonesia: blue whale tours from Dili, Papua expeditions and an overland journey across Flores. Run by twin brothers Gerret and Bennet Marx.", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "founder": [{"@type": "Person", "@id": "https://twinexpeditions.com/about.html#gerret", "name": "Gerret Marx"}, {"@type": "Person", "@id": "https://twinexpeditions.com/about.html#bennet", "name": "Bennet Marx"}], "knowsLanguage": ["en", "de", "id"], "areaServed": [{"@type": "Country", "name": "Timor-Leste"}, {"@type": "Country", "name": "Indonesia"}], "sameAs": ["https://www.google.com/maps?cid=4922873302296551527", "https://www.youtube.com/@TwinExpeditions"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "availableLanguage": ["en", "de"]}},
+      {"@type": "Organization", "@id": "https://twinexpeditions.com/#organization", "name": "Twin Expeditions", "legalName": "Twin Adventures GbR", "url": "https://twinexpeditions.com/", "logo": {"@type": "ImageObject", "url": "https://twinexpeditions.com/assets/favicon.png", "width": 500, "height": 500}, "description": "Private expeditions in Timor-Leste and Indonesia: blue whale tours from Dili, Papua expeditions and an overland journey across Flores. Run by twin brothers Gerret and Bennet.", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "founder": [{"@type": "Person", "@id": "https://twinexpeditions.com/about.html#gerret", "name": "Gerret"}, {"@type": "Person", "@id": "https://twinexpeditions.com/about.html#bennet", "name": "Bennet"}], "knowsLanguage": ["en", "de", "id"], "areaServed": [{"@type": "Country", "name": "Timor-Leste"}, {"@type": "Country", "name": "Indonesia"}], "sameAs": ["https://www.google.com/maps?cid=4922873302296551527", "https://www.youtube.com/@TwinExpeditions"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "requesttwinexpeditions@gmail.com", "telephone": "+4915222454651", "availableLanguage": ["en", "de"]}},
       { "@type": "WebSite", "@id": "https://twinexpeditions.com/#website", "name": "Twin Expeditions", "alternateName": ["Twin Expeditions", "Blue Whale and Adventure Expeditions"], "url": "https://twinexpeditions.com/", "publisher": { "@id": "https://twinexpeditions.com/#organization" }, "inLanguage": "en" },
       { "@type": "ItemList", "@id": "https://twinexpeditions.com/#expeditions", "name": "Private expeditions by Twin Expeditions", "itemListElement": [
         { "@type": "ListItem", "position": 1, "url": "https://twinexpeditions.com/timor-leste-blue-whale.html", "name": "Blue Whales of Timor Leste" },
@@ -42,7 +42,7 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="preload" as="image" href="assets/optimized/berg2-1800.jpg" />
+  <link rel="preload" as="image" type="image/avif" href="/assets/optimized/sharp/berg2.avif" fetchpriority="high" />
   <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
@@ -69,7 +69,7 @@
   <!-- HERO -->
   <section class="hero home-hero" aria-labelledby="hero-title">
     <div class="hero-media">
-      <picture><source type="image/webp" srcset="/assets/optimized/berg2-1800.webp" /><img src="/assets/optimized/berg2-1800.jpg" width="1800" height="1350" alt="The twins Gerret and Bennet at sunrise" fetchpriority="high" /></picture>
+      <picture><source type="image/avif" srcset="/assets/optimized/sharp/berg2.avif" /><source type="image/webp" srcset="/assets/optimized/berg2-1800.webp" /><img src="/assets/optimized/berg2-1800.jpg" width="1800" height="1350" alt="The twins Gerret and Bennet at sunrise" fetchpriority="high" /></picture>
     </div>
     <div class="w hero-body">
       <p class="eyebrow">Off paths · For adventurers, not tourists</p>
@@ -190,7 +190,7 @@
 
     <!-- CLOSER -->
     <section class="closer" aria-labelledby="close-title">
-      <picture><source type="image/webp" srcset="/assets/optimized/drohne.webp 1300w, /assets/optimized/drohne-2200.webp 2121w" sizes="100vw" /><img src="/assets/optimized/drohne-2200.jpg" srcset="/assets/optimized/drohne.jpg 1300w, /assets/optimized/drohne-2200.jpg 2121w" sizes="100vw" width="2121" height="1413" alt="" loading="lazy" /></picture>
+      <picture><source type="image/avif" srcset="/assets/optimized/sharp/drohne.avif" /><source type="image/webp" srcset="/assets/optimized/drohne.webp 1300w, /assets/optimized/drohne-2200.webp 2121w" sizes="100vw" /><img src="/assets/optimized/drohne-2200.jpg" srcset="/assets/optimized/drohne.jpg 1300w, /assets/optimized/drohne-2200.jpg 2121w" sizes="100vw" width="2121" height="1413" alt="" loading="lazy" /></picture>
       <div class="w">
         <p class="eyebrow" style="color:#f3b08f">Plan your trip</p>
         <h2 id="close-title">Not sure which trip suits you?</h2>

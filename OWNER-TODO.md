@@ -33,7 +33,6 @@ Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseit
 - Tageslogbuch (Datum, Arten, im Wasser ja/nein, Wetter) für eine Wochentabelle auf der Saison-Seite.
 
 ### A4. Fotos mit Personen
-- `wircrew.jpg` (Über uns): Namen der beiden Männer und ihr Einverständnis, sonst Foto tauschen.
 - Crew-Fotos (crew-1, crew-2): Einverständnis der Crew; Namen und kurze Vorstellung nur mit Zustimmung.
 
 ---
@@ -41,7 +40,7 @@ Betroffene Stellen (alle mit TODO markiert oder unten aufgelistet): Buchungsseit
 ## B: Inhalte, die die Seiten deutlich stärker machen
 
 ### B1. Über uns (`/about.html`, `/de/ueber-uns.html`)
-- Je 1–2 persönliche Sätze (Hintergrund, was ihr vorher gemacht habt) und ein gutes Foto von euch beiden.
+- Je 1–2 persönliche Sätze (Hintergrund, was ihr vorher gemacht habt).
 - Zertifikate: Freediving-Level, Erste Hilfe, Rettungsschwimmer usw. (nur echte, mit Organisation).
 - Formulierung „Crew wird fair bezahlt“ bestätigen oder streichen.
 

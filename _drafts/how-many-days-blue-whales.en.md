@@ -5,7 +5,7 @@ proposed_url: /how-many-days-blue-whales-timor-leste.html
 hreflang_de: /de/wie-viele-tage-blauwale-timor-leste.html
 title: "How Many Days to Book for Blue Whales in Timor-Leste"   # 52 characters
 description: "What our 2026 logbook says about booking blue whale days in Timor-Leste: sighting rates, days without whales and why we recommend at least three days."   # 152 characters
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article + FAQPage
 links_to: /timor-leste-whale-season-2026-report.html, /timor-leste-blue-whale.html#availability, /whale-watching-timor-leste.html
 ---

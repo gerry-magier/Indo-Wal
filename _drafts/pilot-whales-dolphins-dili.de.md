@@ -5,7 +5,7 @@ proposed_url: /de/grindwale-delfine-timor-leste.html
 hreflang_en: /pilot-whales-dolphins-timor-leste.html
 title: "Grindwale und Delfine vor Dili, Timor-Leste"   # 43 Zeichen
 description: "Blauwale sind die Stars, aber Grindwale und Delfine waren 2026 an mehr als der Hälfte unserer Tage vor Dili dabei. Was dich erwartet und wie wir uns nähern."   # 155 Zeichen
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article
 links_to: /de/wale-beobachten-timor-leste.html#arten, /de/timor-leste-walsaison-2026-bericht.html, /de/whale-watching-richtlinien-timor-leste.html
 images: /assets/optimized/timor-2026/pilot-whales-swimmer.jpg, dolphins-at-the-bow.jpg, dolphin-jump.jpg

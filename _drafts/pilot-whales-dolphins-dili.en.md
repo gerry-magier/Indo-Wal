@@ -5,7 +5,7 @@ proposed_url: /pilot-whales-dolphins-timor-leste.html
 hreflang_de: /de/grindwale-delfine-timor-leste.html
 title: "Pilot Whales and Dolphins off Dili, Timor-Leste"   # 47 characters
 description: "Blue whales get the headlines, but pilot whales and dolphins were with us on more than half of our 2026 days off Dili. What to expect and how we approach them."   # 155 characters
-author: Gerret & Bennet Marx
+author: Gerret & Bennet
 schema: Article
 links_to: /whale-watching-timor-leste.html#species, /timor-leste-whale-season-2026-report.html, /whale-watching-guidelines-timor-leste.html
 images: /assets/optimized/timor-2026/pilot-whales-swimmer.jpg, dolphins-at-the-bow.jpg, dolphin-jump.jpg

@@ -9,12 +9,12 @@ schema: WebPage (about: Organization) + Dataset link to the season report
 
 # Press
 
-We are Gerret and Bennet Marx, twin brothers from Germany. We run small blue whale trips from Dili, Timor-Leste, with a local crew from Atauro, as well as expeditions in Papua and Flores.
+We are Gerret and Bennet, twin brothers from Germany. We run small blue whale trips from Dili, Timor-Leste, with a local crew from Atauro, as well as expeditions in Papua and Flores.
 
 ## Facts at a glance
 
 - Company: Twin Expeditions, operated by Twin Adventures GbR (Germany)
-- Founders: Gerret Marx and Bennet Marx, both on board and in the water on every whale trip
+- Founders: Gerret and Bennet, both on board and in the water on every whale trip
 - First trip to Timor-Leste: October 2025; first full season: 2026
 - Crew: three crew members from a village on Atauro Island
 - Season: October and November; 2027 season from the beginning of October to the end of November
