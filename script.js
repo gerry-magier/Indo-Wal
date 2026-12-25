@@ -808,7 +808,34 @@
         : (isGerman ? `Gesamtpreis: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} fest` : `Total price: US$${meta.usd.toLocaleString()} / €${meta.all.toLocaleString()} fixed`);
     }
 
+    // Tells other scripts (the inline request form on the Timor-Leste page)
+    // which dates and how many guests are selected in the calendar.
+    function emitSelection() {
+      const nDays = state.start && state.end ? daysBetweenInclusive(state.start, state.end) : 0;
+      const valid = nDays > 0 && nDays <= MAX_DAYS;
+      document.dispatchEvent(new CustomEvent('twin:selection', {
+        detail: {
+          start: state.start ? dateToISO(state.start) : null,
+          end: state.end ? dateToISO(state.end) : null,
+          days: valid ? nDays : 0,
+          persons: state.persons,
+          openTrip: isOpenTripSelection(),
+          blocked: selectionContainsBlockedDays(state.start, state.end),
+          privateUsd: valid ? (PRIVATE_PRICE.usd[nDays] || 0) : 0,
+          privateEur: valid ? (PRIVATE_PRICE.eur[nDays] || 0) : 0,
+          sharedUsdPerPerson: valid ? SHARED_PRICE_PER_PERSON_PER_DAY * nDays : 0
+        }
+      }));
+    }
+
+    window.twinCalendar = {
+      preset: (startIso, endIso) => presetDates(startIso, endIso),
+      clear: () => { state.start = null; state.end = null; syncFormDates(); updateMeta('main'); updateMeta('booking'); renderAllCalendars(); },
+      emit: () => emitSelection()
+    };
+
     function updateMeta(prefix) {
+      if (prefix === 'main') emitSelection();
       const selected = $(`#${prefix}SelectedDays`);
       const price = $(`#${prefix}Price`);
       const total = $(`#${prefix}TotalPrice`);

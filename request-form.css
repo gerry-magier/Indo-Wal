@@ -1,0 +1,67 @@
+/* Shared request / application form (Atauro application, Timor-Leste request).
+   Scoped to body.tx like brand.css. */
+/* ---------- application ---------- */
+.tx .bts-apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.tx .bts-apply-side .ticks{margin-top:1.6rem}
+.tx .bts-apply-side .ticks li{font-size:.98rem}
+.tx .bts-form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.4rem,3.5vw,2.4rem)}
+.tx .bts-form .row{margin:0 0 1.35rem}
+.tx .bts-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+@media (max-width:620px){.tx .bts-form .row2{grid-template-columns:1fr}}
+.tx .bts-form label.l,.tx .bts-form legend{display:block;font-weight:600;font-size:.95rem;color:var(--ink);margin:0 0 .45rem;padding:0}
+.tx .bts-form .opt{font-weight:400;color:var(--ink-3)}
+.tx .bts-form fieldset{border:0;margin:0 0 1.35rem;padding:0;min-width:0}
+.tx .bts-form input[type=text],.tx .bts-form input[type=email],.tx .bts-form select,.tx .bts-form textarea{
+  width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);
+  border:1px solid var(--line-strong);border-radius:var(--r);padding:.75rem .85rem;box-shadow:none;
+}
+.tx .bts-form textarea{min-height:110px;resize:vertical}
+.tx .bts-form input:focus,.tx .bts-form select:focus,.tx .bts-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.tx .bts-form [aria-invalid=true]{border-color:#b3261e;background:#fdf3f2}
+.tx .bts-choice{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.tx .bts-choice.one{grid-template-columns:1fr}
+@media (max-width:520px){.tx .bts-choice{grid-template-columns:1fr}}
+.tx .bts-choice label{display:flex;gap:.65rem;align-items:flex-start;padding:.75rem .85rem;border:1px solid var(--line-strong);border-radius:var(--r);cursor:pointer;background:var(--paper);font-size:.97rem;line-height:1.35}
+.tx .bts-choice label:hover{border-color:var(--ink-3)}
+.tx .bts-choice input{margin:.15rem 0 0;accent-color:var(--accent);width:1.05rem;height:1.05rem;flex:none}
+.tx .bts-choice label:has(input:checked){border-color:var(--accent);background:#fff5ef}
+.tx .bts-choice label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.tx .bts-choice small{display:block;color:var(--ink-3);font-size:.85rem}
+.tx .bts-form fieldset[aria-invalid=true] .bts-choice label{border-color:#b3261e}
+.tx .bts-ack{display:flex;gap:.7rem;align-items:flex-start;padding:1rem 1.05rem;background:var(--sand);border-radius:var(--r);cursor:pointer;font-size:.97rem;line-height:1.45;color:var(--ink)}
+.tx .bts-ack input{margin:.2rem 0 0;accent-color:var(--accent);width:1.1rem;height:1.1rem;flex:none}
+.tx .bts-ack.invalid{outline:2px solid #b3261e;outline-offset:0}
+.tx .bts-err{display:block;color:#b3261e;font-size:.88rem;margin-top:.4rem}
+.tx .bts-err:empty{display:none}
+.tx .bts-summary{display:none;margin:0 0 1.35rem;padding:.9rem 1rem;border-left:3px solid #b3261e;background:#fdf3f2;color:#7a1a14;font-size:.95rem}
+.tx .bts-summary.show{display:block}
+.tx .bts-send{margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.tx .bts-send p.lbl{font-weight:600;margin:0 0 .8rem}
+.tx .bts-send .btn{display:inline-flex;align-items:center;gap:.55rem}
+.tx .btn-wa-solid{background:#127a3e;border-color:#127a3e;color:#fff}
+.tx .btn-wa-solid:hover{background:#0d5f30;border-color:#0d5f30;color:#fff}
+.tx .bts-fine{margin:1rem 0 0;font-size:.86rem;color:var(--ink-3)}
+.tx .bts-fine a{color:var(--ink-2)}
+.tx .bts-status{display:none;margin-top:1.4rem;padding:1.1rem 1.2rem;border:1px solid var(--line-strong);border-left:3px solid var(--ocean-2);background:var(--paper);border-radius:var(--r)}
+.tx .bts-status.show{display:block}
+.tx .bts-status p{margin:0 0 .7rem;color:var(--ink-2)}
+.tx .bts-status p.h{color:var(--ink);font-weight:600}
+.tx .bts-status textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.7rem}
+.tx .bts-status .btn{margin-top:.7rem;padding:.6rem 1rem;font-size:.9rem}
+@media (max-width:860px){.tx .bts-apply{grid-template-columns:1fr}}
+
+
+/* ---------- additions for the Timor-Leste request form ---------- */
+.tx .bts-form input[type=tel]{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--line-strong);border-radius:var(--r);padding:.75rem .85rem;box-shadow:none}
+.tx .bts-pick{padding:1rem 1.1rem;border:1px dashed var(--line-strong);border-radius:var(--r);background:var(--paper);font-size:.97rem;line-height:1.5;color:var(--ink-2)}
+.tx .bts-pick strong{color:var(--ink)}
+.tx .bts-pick.set{border-style:solid;border-color:var(--accent);background:#fff5ef}
+.tx .bts-pick a{color:var(--ink);font-weight:600}
+.tx .bts-pick .p{display:block;margin-top:.25rem;color:var(--ink)}
+.tx fieldset[aria-invalid=true] .bts-pick,.tx .bts-pick[aria-invalid=true]{border-color:#b3261e;background:#fdf3f2}
+.tx .bts-ok{display:none;margin-top:1.4rem;padding:1.1rem 1.2rem;border:1px solid var(--line-strong);border-left:3px solid #127a3e;background:#f2f8f4;border-radius:var(--r)}
+.tx .bts-ok.show{display:block}
+.tx .bts-ok p{margin:0;color:var(--ink)}
+.tx .bts-ok p + p{margin-top:.5rem;color:var(--ink-2)}
+.tx .bts-form .btn[disabled]{opacity:.6;cursor:progress}
+.tx .bts-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}

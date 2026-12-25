@@ -809,3 +809,47 @@ body.tx :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border
 .tx .guidelines-note{margin:2.4rem 0 0;padding:1.4rem 1.6rem;background:#fff;border-left:3px solid var(--accent);border-radius:0 var(--r) var(--r) 0;max-width:62rem}
 .tx .guidelines-note h3{margin:0 0 .5rem}
 .tx .guidelines-note p{color:var(--ink-2);line-height:1.7;margin:0 0 .6rem}
+
+/* ---------- Beyond the Season (July 2027): homepage teaser + cross-promo ---------- */
+.tx .bts-teaser{background:var(--ocean);color:#e9eef1}
+.tx .bts-teaser-in{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);min-height:clamp(560px,46vw,760px)}
+.tx .bts-teaser-media{display:block;position:relative;overflow:hidden;cursor:pointer;min-height:100%}
+.tx .bts-teaser-media picture,.tx .bts-teaser-media img{position:absolute;inset:0;width:100%;height:100%}
+.tx .bts-teaser-media img{object-fit:cover;object-position:35% center;cursor:pointer;transition:transform .8s ease}
+.tx .bts-teaser-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,39,53,0) 70%,rgba(11,39,53,.55));pointer-events:none}
+.tx .bts-teaser-media:hover img{transform:scale(1.025)}
+.tx .bts-teaser-body{align-self:center;padding:clamp(3rem,6vw,5.5rem) clamp(1.5rem,5vw,5rem);max-width:640px}
+.tx .bts-teaser-kicker{margin:0 0 1rem;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f3b08f}
+.tx .bts-teaser-kicker b{display:inline-block;margin-right:.6rem;padding:.25rem .55rem;border-radius:2px;background:var(--accent);color:#fff;font-weight:600}
+.tx .bts-teaser h2{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;color:#fff}
+.tx .bts-teaser-sub{font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.45rem);line-height:1.35;color:#fff;margin:1rem 0 1.2rem;max-width:34ch}
+.tx .bts-teaser-body > p:not([class]){color:#c3d0d7;max-width:56ch}
+.tx .bts-teaser-facts{list-style:none;margin:1.4rem 0 1.8rem;padding:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,.2)}
+.tx .bts-teaser-facts li{padding:.8rem 1rem .8rem 0;border-bottom:1px solid rgba(255,255,255,.2);font-family:var(--serif);font-size:1.12rem;color:#fff}
+.tx .bts-teaser-facts span{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#9fb3be;margin-bottom:.2rem}
+@media (max-width:860px){
+  .tx .bts-teaser-in{grid-template-columns:1fr;min-height:0}
+  .tx .bts-teaser-media{aspect-ratio:4/3;min-height:0}
+  .tx .bts-teaser-media::after{background:linear-gradient(180deg,rgba(11,39,53,0) 65%,rgba(11,39,53,.6))}
+  .tx .bts-teaser-body{max-width:none;padding:2.4rem 1.25rem 3.2rem}
+}
+@media (max-width:420px){.tx .bts-teaser-facts{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.tx .bts-teaser-media img{transition:none}.tx .bts-teaser-media:hover img{transform:none}}
+/* pointer from the blue whale hero to the July expedition */
+.tx .hero-alt{display:table;margin:1.2rem 0 0;font-size:.95rem;color:rgba(255,255,255,.82);text-decoration:none}
+.tx .hero-alt strong{color:#fff;font-weight:600;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:1px;transition:border-color .2s}
+.tx .hero-alt:hover strong{border-color:#fff}
+.tx .hero-alt + .hero-rating{margin-top:1rem}
+.tx .sec-request{padding-top:clamp(1rem,3vw,2rem);border-top:0}
+.tx .bts-promo{border-top:1px solid var(--line)}
+.tx .bts-promo-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.tx .bts-promo-media{display:block;aspect-ratio:4/3;cursor:pointer}
+.tx .bts-promo-media img{cursor:pointer}
+.tx .bts-promo-meta{margin:1.2rem 0 0;padding:.9rem 1.1rem;background:var(--sand);border-left:3px solid var(--accent);font-size:.95rem;color:var(--ink)}
+@media (max-width:860px){.tx .bts-promo-in{grid-template-columns:1fr}}
+/* full-bleed drone loop band (blue whale page) */
+.tx .whale-band{position:relative;overflow:hidden;background:var(--ocean);height:clamp(420px,52vw,780px)}
+.tx .whale-band picture,.tx .whale-band img,.tx .whale-band video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tx .whale-band video{opacity:0;transition:opacity .8s ease}
+.tx .whale-band video.is-playing{opacity:1}
+@media (max-width:640px){.tx .whale-band{height:118vw}}
