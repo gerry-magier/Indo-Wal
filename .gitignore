@@ -7,3 +7,7 @@ __pycache__/
 
 # Node is only used for tests (npm test)
 node_modules/
+
+# Internal working notes, never upload
+/timor-leste-anfragen.md
+/website-texte.md
