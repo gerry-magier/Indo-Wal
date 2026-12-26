@@ -14,7 +14,7 @@
     whatsappNumber: '4915222454651',          // international format, digits only
     whatsappDisplay: '+49 1522 2454651',
     email: 'requesttwinexpeditions@gmail.com',
-    openTrip: { start: '2027-10-27', end: '2027-10-31', usdPerPerson: 1500 },
+    openTrip: { start: '2027-11-01', end: '2027-11-05', usdPerPerson: 1500 },
     subjects: {                               // same subjects as the request modal (mail filters)
       private: '🐋 New Expedition Request: Blue Whales Timor Leste',
       open: '🐋 Shared Trip Interest / Waitlist: Blue Whales Timor Leste',
@@ -38,11 +38,11 @@
       day: 'day', days: 'days',
       pick: {
         none: { private: 'No dates selected yet. <a href="#availability" data-rq-cal>Pick up to five days in the calendar above</a>.',
-                open: 'The Open Trip runs from <strong>27 to 31 October 2027</strong>. Want other dates? <a href="#availability" data-rq-cal>Pick them in the calendar</a> and we\'ll put you on the waitlist.',
+                open: 'The Open Trip runs from <strong>1 to 5 November 2027</strong>. Want other dates? <a href="#availability" data-rq-cal>Pick them in the calendar</a> and we\'ll put you on the waitlist.',
                 question: 'Dates are optional for questions. <a href="#availability" data-rq-cal>Pick them in the calendar</a> if you already have some in mind.' },
         start: 'Start: <strong>{s}</strong>. Now choose an end date in the calendar (up to five days).',
         range: 'Your dates: <strong>{s} – {e}</strong> ({n})',
-        openFixed: '<strong>Open Trip 27–31 October 2027</strong> (5 days)',
+        openFixed: '<strong>Open Trip 1–5 November 2027</strong> (5 days)',
         waitlist: 'Preferred dates for the waitlist: <strong>{s} – {e}</strong> ({n})',
         privatePrice: 'Private boat: US${usd} / €{eur} in total for your group',
         openPrice: 'US$1,500 (about €1,380) per person for all 5 days',
@@ -81,11 +81,11 @@
       day: 'Tag', days: 'Tage',
       pick: {
         none: { private: 'Noch keine Termine ausgewählt. <a href="#availability" data-rq-cal>Such dir oben im Kalender bis zu fünf Tage aus</a>.',
-                open: 'Der Open Trip läuft vom <strong>27. bis 31. Oktober 2027</strong>. Lieber andere Termine? <a href="#availability" data-rq-cal>Such sie dir im Kalender aus</a>, dann setzen wir dich auf die Warteliste.',
+                open: 'Der Open Trip läuft vom <strong>1. bis 5. November 2027</strong>. Lieber andere Termine? <a href="#availability" data-rq-cal>Such sie dir im Kalender aus</a>, dann setzen wir dich auf die Warteliste.',
                 question: 'Termine sind bei Fragen freiwillig. <a href="#availability" data-rq-cal>Wähl sie im Kalender</a>, wenn du schon welche im Kopf hast.' },
         start: 'Start: <strong>{s}</strong>. Wähl jetzt im Kalender noch ein Enddatum (bis zu fünf Tage).',
         range: 'Deine Termine: <strong>{s} – {e}</strong> ({n})',
-        openFixed: '<strong>Open Trip 27.–31. Oktober 2027</strong> (5 Tage)',
+        openFixed: '<strong>Open Trip 1.–5. November 2027</strong> (5 Tage)',
         waitlist: 'Wunschtermine für die Warteliste: <strong>{s} – {e}</strong> ({n})',
         privatePrice: 'Privates Boot: US${usd} / €{eur} insgesamt für eure Gruppe',
         openPrice: 'US$1.500 (etwa €1.380) pro Person für alle 5 Tage',

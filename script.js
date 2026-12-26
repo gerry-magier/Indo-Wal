@@ -383,12 +383,12 @@
       if (requestSubtitle) {
         requestSubtitle.textContent = isGerman
           ? (isShared
-            ? 'Frag einen Platz im Open Trip vom 27. bis 31. Oktober 2027 an oder nenn uns deinen Wunschtermin für die Warteliste.'
+            ? 'Frag einen Platz im Open Trip vom 1. bis 5. November 2027 an oder nenn uns deinen Wunschtermin für die Warteliste.'
             : (isContact
               ? 'Frag uns alles. Wir antworten klar und sagen ehrlich, ob die Reise zu euch passt.'
               : 'Schickt eine unverbindliche Anfrage. Wir antworten mit Verfügbarkeit und einer ehrlichen Einschätzung. Ein Vertrag entsteht erst, wenn ihr unser Angebot annehmt.'))
           : (isShared
-            ? 'Request a spot on the Open Trip from 27 to 31 October 2027, or tell us your preferred dates for the waitlist.'
+            ? 'Request a spot on the Open Trip from 1 to 5 November 2027, or tell us your preferred dates for the waitlist.'
             : (isContact
               ? 'Ask us anything. We’ll answer clearly and let you know whether the trip is right for you.'
               : 'Send a no-obligation inquiry. We’ll reply with availability and an honest assessment. No contract is formed until you accept our offer. Payment is due within 5 business days.'));
@@ -574,7 +574,7 @@
     const SHARED_PRICE_PER_PERSON_PER_DAY = 300;
     // Fixed Open Trip dates (inclusive). Shown with an accent border in the calendar.
     const OPEN_TRIPS = [
-      { start: new Date(2027, 9, 27), end: new Date(2027, 9, 31) }
+      { start: new Date(2027, 10, 1), end: new Date(2027, 10, 5) }
     ];
 
     function findOpenTrip(d) {
@@ -723,8 +723,8 @@
         if (findOpenTrip(d)) {
           cell.classList.add('ot');
           cell.title = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith('de')
-            ? 'Open Trip 27.–31. Oktober 2027'
-            : 'Open Trip 27–31 October 2027';
+            ? 'Open Trip 1.–5. November 2027'
+            : 'Open Trip 1–5 November 2027';
         }
 
         if (isBlockedDate(d)) {
@@ -884,7 +884,7 @@
         const sharedTotal = SHARED_PRICE_PER_PERSON_PER_DAY * nDays;
         price.textContent = formatSharedPrice(nDays, isGerman);
         total.textContent = isOpenTripSelection()
-          ? (isGerman ? 'Fester Open-Trip-Termin, noch 4 von 5 Plätzen frei.' : 'Fixed Open Trip date, 4 of 5 spots still available.')
+          ? (isGerman ? 'Fester Open-Trip-Termin, noch 3 von 5 Plätzen frei.' : 'Fixed Open Trip date, 3 of 5 spots still available.')
           : (isGerman
             ? 'Das ist ein Wunschzeitraum. Wir melden uns, sobald es dafür einen Open Trip gibt.'
             : 'These are preferred dates. We will let you know as soon as there is an Open Trip for them.');

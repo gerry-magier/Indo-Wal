@@ -111,13 +111,13 @@ async function openPage(port) {
 const L = {
   en: {
     url: '/timor-leste-blue-whale.html', alt: '/beyond-the-season-atauro.html', home: '/',
-    pickDates: '5 October 2027 – 8 October 2027', price: 'US$5,000', open: 'Open Trip 27–31 October 2027',
+    pickDates: '5 October 2027 – 8 October 2027', price: 'US$5,000', open: 'Open Trip 1–5 November 2027',
     errDates: 'Please pick your start and end date', ok: 'your request has arrived', fail: "that didn't work",
     waOpened: 'only sent once you press send', terms: 'Terms & Conditions: read and accepted'
   },
   de: {
     url: '/de/timor-leste-blue-whale.html', alt: '/de/beyond-the-season-atauro.html', home: '/de/',
-    pickDates: '5. Oktober 2027 – 8. Oktober 2027', price: 'US$5.000', open: 'Open Trip 27.–31. Oktober 2027',
+    pickDates: '5. Oktober 2027 – 8. Oktober 2027', price: 'US$5.000', open: 'Open Trip 1.–5. November 2027',
     errDates: 'Bitte wähl oben im Kalender', ok: 'deine Anfrage ist bei uns angekommen', fail: 'nicht geklappt',
     waOpened: 'Abgeschickt ist sie erst', terms: 'Reisebedingungen: gelesen und akzeptiert'
   }
